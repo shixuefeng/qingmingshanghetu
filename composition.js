@@ -1,0 +1,75 @@
+/* World coordinates: the left edge is the end of the handscroll. Painter's-order
+   objects use a separate depth so tall foreground motifs occlude naturally. */
+(() => {
+'use strict';
+const W=600*528/24.8,H=600,TILE=620, ns='http://www.w3.org/2000/svg';
+const groups=[],tiles=new Map(),objects=new Map(),cache=new Map(); let uid=0;
+const round=v=>Math.round(v*100)/100;
+function random(seed){let a=seed|0;return()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296}}const r=random(1168); const between=(a,b)=>a+(b-a)*r(),choose=a=>a[Math.floor(r()*a.length)];
+const el=(tag,attrs='')=>`<${tag} ${attrs}/>`;
+const path=(d,fill='none',stroke='#5f5541',sw=.9,extra='')=>el('path',`d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" ${extra}`);
+function add(x,y,s,reach,make,depth=y){groups.push({id:uid++,x,y,s,reach:reach*Math.abs(s),make,depth});}
+function person(x,y,s,role,face=null,depth=y){const seed=uid+465,f=face||choose([-1,1]);add(x,y,s,37,()=>Fig.person(seed,role,f),depth)}
+function house(x,y,s,kind){let seed=uid+64;add(x,y,s,174,()=>{let body=Arch.house(seed,kind);return seed%5===0&&kind!=='inn'&&kind!=='shop'?`<g transform="scale(-1 1)">${body}</g>`:body})}
+function tree(x,y,s,kind){let seed=uid+75;add(x,y,s,164,()=>Land.tree(seed,kind))}
+function stall(x,y,s=1){let seed=uid+493;add(x,y,s,90,()=>Arch.stall(seed));person(x+18*s,y+8*s,s*.89,'vendor',-1)}
+function ship(x,y,s,kind){let seed=uid+536;add(x,y,s,190,()=>Fig.boat(seed,kind))}
+function field(x,y,s){let seed=uid+978;add(x,y,s,215,()=>Land.field(seed))}
+function animal(x,y,s,kind){let seed=uid+886;add(x,y,s,90,()=>Fig.animal(seed,kind))}
+function cart(x,y,s,kind){let seed=uid+324;add(x,y,s,120,()=>Fig.cart(seed,kind))}
+function stone(x,y,s,kind){let seed=uid+500;add(x,y,s,65,()=>Land[kind](seed))}
+function prop(x,y,s,make,reach=80,d=y){add(x,y,s,reach,make,d)}
+/* Hand-drafted narrative props. All marks are paths in local coordinates. */
+function fence(n=6){let v='';for(let i=0;i<2;i++)v+=path(`M0 ${-8-i*6}l${n*13} ${-n*2.2}`,'none','#786a4b',1.9);for(let j=0;j<=n;j++)v+=path(`M${j*13} ${-j*2.2}l-.5 -18m2.2 1 .1 15`,'none','#706044',.95);return v}
+function jars(){let v='';for(let j=0;j<8;j++){let x=(j%5)*9+(j>4?4:0),y=(j>4?4:0)-(j%5)*1.4;v+=`<g transform="translate(${x} ${y})">`+path('M-2 -13q2 -1 4 0l.1 2Q8 -8 5 -2Q1 2 -4 -.8q-4 -5 1 -10Z','#a4987a','#5c5643',.7)+path('M-3 -12q3 .9 6 -.4m-7 4q3 1 8 0','none','#746952',.5)+'</g>'}return v}
+function grain(){let v='';for(let j=0;j<5;j++){let x=j*10,y=j%2*-4;v+=`<g transform="translate(${x} ${y})">`+path('M-9 0q-3 -8 3 -17l4 -1 -1 -4 5 .3 -2 4q7 7 8 16Q1 2 -9 0Z','#c0ae85','#655c45',.85)+path('M-5 -4q1 -7 5 -13m4 14q0 -9 -2 -13','none','#8a7b5d',.6)+'</g>'}return v}
+function landing(){let v=path('M-37 -4l50 -13 39 9 -50 17z','#ac9a75');for(let j=0;j<10;j++){let x=-36+j*5;v+=path(`M${x} ${-3-j*1.25}l37 9`,'none','#75684e',.65)}return v+path('M-35 -4v10m37 1v9m48 -24v10M-11 -12v-17m2 16v-15','none','#5f513b',2)}
+function tent(seed){let v=path('M-43 -42l8 -14 50 -5 18 9 7 15 -51 10z','#ac9b79','#5a503b',1)+path('M-43 -42q25 0 32 15l51 -10 -1 8q-24 7 -50 10l-32 -14z','#c9b38b','#6a5d43',.9)+path('M-40 -34v33m30 -20V7m46 -34v26M-36 -3l35 9 30 -8m-67 -3v7m36 4v7m29 -12v7','none','#5b513d',1.8);for(let i=0;i<11;i++){let x=-30+i*5;v+=path(`M${x} ${-55-i*.39}q6 10 14 22`,'none','#817458',.55)}return v+`<g transform="translate(-26 -2) scale(.65)">${jars()}</g>`}
+function sedan(){return path('M-64 -17l104 -5 20 2 -105 5z','#968162')+path('M-21 -16l6 -31 24 -5 17 9 -3 27 -26 6z','#8d7e65')+path('M-25 -43l9 -11 24 -5 22 11 -3 6 -22 -7 -27 10z','#7b7d69')+path('M-12 -42l18 -4v25l-20 4z','#b9a77e')+path('M10 -45l11 5v16l-11 -4z','#6c6856')+path('M-12 -41q5 6 12 2m-9 3q4 3 8 0m-5 5 4 6M-22 -15l24 7 25 -6','none','#5e5542',.75)}
+function pavilionArch(){let v=path('M-37 1V-73l4 -.6V0zm72 -8V-81l4 -1v74z','#8d644e')+path('M-46 -66q13 0 15 -11l53 -7q7 9 26 8l-5 5 -75 12z','#82816c')+path('M-39 -62l77 -12 -2 12 -72 11z','#b5a07c')+path('M-27 -58q11 31 26 3 20 19 28 -8','none','#916e54',2.3)+path('M-34 -55q11 7 17 2l-7 18 -7 -9zm65 -11q-10 10 -15 8l9 16 2 -10z','#ada085')+path('M-11 -59l24 -4v8l-24 4z','#6b5c46');return v+`<text x="2" y="-54.5" fill="#dfcba4" style="font:5px serif" text-anchor="middle" transform="rotate(-8 2 -54.5)">正　店</text>`}
+function walkingGroup(x,y,k,spread=52,scale=1){for(let j=0;j<k;j++){const a=between(-spread/2,spread/2),b=between(-7,8);person(x+a,y+b+.13*a,scale*between(.8,1.04),choose(['walker','walker','porter','watcher','scholar','woman']))}}
+// Lower city's high street: irregular courts, lanes, awnings and courtyard trees.
+function cityRoad(x){return 348+47*Math.sin(x/530)+18*Math.sin(x/238)}
+function cityRoadArt(a,b){let top=[],bot=[],inner=[];for(let x=a-36;x<=b+40;x+=22){let y=cityRoad(x);top.push(`${round(x)} ${round(y-34)}`);bot.unshift(`${round(x)} ${round(y+55)}`);inner.push(`${round(x)} ${round(y+55)}`)}return path('M'+top.join(' L')+' L'+bot.join(' L')+'Z','#dfcba3','none')+path('M'+inner.join(' L'),'none','#b9a580',1.2)}
+function compose(){
+for(let i=0;i<28;i++){let x=i*147+between(3,45);if(Math.abs(x-3420)<230)continue;let y=cityRoad(x);house(x,y-between(60,95),between(.85,1.2),choose(['inn','hall','shop','yard']));if(i%2===0)house(x-69,y-120,between(.75,1),'yard');if(i%3!==1)tree(x+between(-80,80),y-between(72,110),between(.7,1.14),choose(['elm','bare','pine']));if(i%3!==0)stall(x+between(-45,45),y-22,between(.68,.95));walkingGroup(x,y+10,Math.floor(between(3,7)),120,1.02);if(i%5===2){cart(x+18,y+33,1,'hand');person(x+63,y+33,1,'porter')}if(i%4===1)prop(x+60,y-15,1,jars);if(i%4===0)prop(x-51,y-32,1.07,pavilionArch);if(i%4===3)animal(x-34,y+16,1,'donkey');if(i%5>1){house(x+40,between(527,590),between(1.1,1.5),choose(['shop','hut','inn']));tree(x+115,between(525,590),between(1,1.37),choose(['elm','bare']))}}
+const gateX=3420,gateY=cityRoad(gateX)+5;prop(gateX,gateY,1.08,()=>Arch.gate(534),272);for(let k=0;k<5;k++){animal(gateX+65+k*60,gateY+18+k*2,1.06,'camel');if(k%2===0)person(gateX+45+k*60,gateY+21+k*2,.97,'porter',-1)}walkingGroup(gateX-80,gateY+42,9,125,1);
+// Riparian settlement and bustling landings on both sides of the bridge.
+for(let i=0;i<35;i++){let x=3960+i*180+between(-42,42),y=Land.farBank(x),road=Math.min(y-17,391);if(Math.abs(x-6950)>135){if(i%5!==4)house(x,road-between(17,57),between(.78,1.1),choose(['hut','inn','shop','yard']));if(i%3!==1)tree(x+between(32,74),road-40,between(.73,1.13),choose(['willow','elm','bare']));if(i%4===0)prop(x+24,road-8,.98,tent);walkingGroup(x+30,road,Math.floor(between(2,5)),86,.84)}if(i%5===3&&Math.abs(x-7150)>300){prop(x-29,y+3,.9,landing);prop(x-41,y-9,.9,grain);ship(x+35,y+43,between(.64,.79),'moored')}}
+for(let i=0;i<32;i++){let x=3920+i*201+between(-35,35),y=Land.nearBank(x);if(y>550||Math.abs(x-7360)<120)continue;if(i%4!==1)walkingGroup(x,y+35,Math.floor(between(2,6)),120,between(.87,1.04));if(i%5===2){prop(x-12,y+31,.96,grain);stall(x+53,y+72,.96)}if(i%4===0){house(x+14,y+139,between(1,1.28),choose(['hut','shop']));tree(x-60,y+109,between(.94,1.19),choose(['willow','elm']))}if(i%3===0)stone(x+60,y+6,1.11,'reeds');if(i%5===3)stone(x-64,y+8,1,'rocks')}
+// Deliberately composed vessels, including the long low craft entering the arch.
+for(const [x,t,s,k] of [[4480,.63,.85,'ferry'],[4930,.53,1,'cargo'],[5460,.54,.8,'skiff'],[5790,.49,.92,'moored'],[6265,.65,.96,'cargo'],[6610,.4,.81,'skiff'],[7570,.6,1.01,'cargo'],[7978,.48,.72,'skiff'],[8335,.66,1.1,'cargo'],[8960,.48,.85,'ferry'],[9460,.58,1,'cargo'],[9940,.61,.8,'skiff']]){let far=Land.farBank(x),near=Land.nearBank(x);ship(x,far+(near-far)*t,s,k)}
+// Main bridge, its ramps, foreground shore market and mooring scene.
+const bx=7150,by=397;if(window.Spectacle){prop(bx,by,1,()=>Spectacle.vessel(),410,by-20);prop(bx,by,1,()=>Spectacle.bridgeWitnesses(),270,by+18)}else{ship(7017,Land.nearBank(7017)-9,1.36,'lowered');ship(7222,Land.farBank(7222)+39,.89,'ferry')}prop(bx,by,1,()=>Arch.bridge(13),280,by+15);
+for(let j=0;j<36;j++){let t=(j+.5)/36,lane=between(.34,.85),a=Math.abs(2*t-1);if(t>.39&&t<.64&&j%2===0)continue;let dx=420*t-210+24*(lane-.5),yy=-132+(t<.5?22:127)*a*a*(2-a)+31*(lane-.5);person(bx+dx,by+yy,between(.75,.94),j%4===1?'watcher':choose(['walker','scholar','woman','porter']),j%3===1?-1:1,by+16+lane+j*.0001)}
+for(const [x,y,s,k] of [[6770,218,.92,'inn'],[6893,212,.83,'shop'],[7510,505,1.12,'shop'],[7707,555,1.23,'inn']])house(x,y,s,k);
+for(const [x,y,s] of [[6810,255,.82],[6870,275,.82],[7471,427,.99],[7548,444,.99],[7282,492,.95]])stall(x,y,s);
+walkingGroup(6895,269,10,101,.87);walkingGroup(7415,414,13,120,.97);walkingGroup(7300,488,8,96,1.04);
+prop(7500,434,1.1,grain);prop(7360,480,1.15,jars);cart(7462,465,1.05,'hand');animal(7180,487,1.07,'donkey');person(7206,492,1.02,'porter',-1);tree(6990,541,1.22,'willow');tree(6740,549,1.08,'bare');prop(6780,540,1.4,()=>fence(8));stone(7075,548,1.15,'reeds');stone(6870,548,1.1,'rocks');
+// Bridge approach: a continuous dusty trail, waterside timber quay, food stalls and tea tables.
+function tea(seed){let c=path('M-21 -12l26 -7 18 5 -26 8z','#ad946e')+path('M-19 -12v12m16 -6v12m24 -18v11','none','#66543b',1.7);for(let i=0;i<4;i++){let k=i*5;c+=path(`M${k-10} ${-13-i*.5}q3 1 5 -.7q0 4 -4 3z`,'#dfcd9e','#77684f',.7)}return c+path('M-21 1l-9 3m23 1 14 -3m-35 3v5m31 -8v6','none','#705e44',1.7)}
+function ramp(cx,cy,length,rise,width){let d='',d2='';for(let k=0;k<52;k++){let t=(Math.sin(k*42.773)*43758.54)%1;t=Math.abs(t);let shift=width*(Math.sin(1.6+k*13.7)*.45);let a=length*t,b=rise*t+shift;d+=`M${round(a)} ${round(b)}q5 -1 11 1`;if(k%5===0)d2+=`M${round(a)} ${round(b+3)}l7 2`}prop(cx,cy,1,()=>path(`M0 ${-width*.42} Q${length*.45} ${rise*.37-width*.58} ${length} ${rise-width*.44}l0 ${width*.88}Q${length*.48} ${rise*.54+width*.39} 0 ${width*.44}Z`,'#dac59c','none')+path(d,'none','#ab9571',.57,'opacity=".54"')+path(d2,'none','#efe0b9',.9),Math.abs(length)+100,5)}
+ramp(7358,403,614,154,44);ramp(6490,246,446,39,26);
+for(const [xx,yy,ss,k] of [[6578,192,.81,'yard'],[6663,166,.82,'hall'],[6670,239,1.03,'hut'],[6780,156,.76,'hut'],[6841,173,.68,'yard'],[7240,194,.7,'hut'],[7342,214,.78,'yard'],[7429,248,.92,'inn'],[7650,224,.82,'hut'],[7181,559,1.18,'yard'],[7350,600,1.33,'inn'],[7490,570,1.16,'hut']])house(xx,yy,ss,k);
+for(const [xx,yy,ss,k] of [[6630,184,.86,'elm'],[6794,180,.74,'bare'],[7400,222,.9,'elm'],[7498,256,1,'willow'],[7666,264,.93,'elm'],[7180,559,1.12,'elm']])tree(xx,yy,ss,k);
+for(const [xx,yy,ss] of [[6740,241,.76],[6800,261,.75],[7489,452,.93],[7616,492,.95],[7556,504,.98]])prop(xx,yy,ss,tent);
+for(const [xx,yy,ss] of [[6722,254,.7],[7450,469,.92],[7510,473,.94],[7604,515,1.03]]){prop(xx,yy,ss,()=>tea(7));person(xx-16,yy+1,.9*ss,'scholar',1);person(xx+11,yy+6,.91*ss,'vendor',-1)}
+prop(6752,274,.83,landing);prop(6838,279,.9,landing);prop(6811,272,.9,jars);prop(6882,278,.82,grain);walkingGroup(6828,271,6,92,.8);
+prop(7344,461,1,()=>fence(7));prop(7638,475,1.1,()=>fence(6));walkingGroup(7513,460,8,92,.98);walkingGroup(7605,496,7,87,.98);animal(7571,484,.99,'ox');cart(7660,493,1.04,'hand');
+// Individual walkers follow short ground routes; their limbs still animate independently.
+for(const [xx,yy,dist,face,role] of [[6710,261,50,1,'porter'],[6848,275,26,1,'walker'],[7395,423,54,1,'walker'],[7542,463,39,-1,'porter'],[7590,502,52,1,'walker'],[3510,cityRoad(3510)+22,51,1,'walker'],[1230,cityRoad(1230)+12,45,-1,'porter'],[8890,Land.farBank(8890)-13,40,-1,'walker'],[11355,338,48,-1,'porter']]){let seed=Math.round(xx);prop(xx,yy,1,()=>`<g class="travel" style="--dist:${dist*face}px;--rise:${face*dist*.14}px;--time:${10+seed%6}s;--phase:-${(seed%19)*.47}s">${Fig.person(seed,role,face)}</g>`,dist+35)}
+// Eastern outskirts: broad fields give way to hamlets and an escorted sedan.
+for(let i=0;i<20;i++){let x=9920+i*146+between(-33,33),y=330+44*Math.sin(x/320);if(i%3!==2){field(x+20,y-109,1.1);field(x-24,y+137,1.16)}if(i%4===1||i%5===0){house(x,y-62,between(.8,1),'hut');tree(x+between(46,61),y-58,between(.85,1.11),choose(['bare','elm','willow']));prop(x+18,y-41,.9,()=>fence(6))}if(i%3!==0)walkingGroup(x,y+13,Math.floor(between(1,4)),91,.93);if(i%4===3){animal(x+5,y+26,1,'ox');person(x+33,y+30,.94,'porter',1)}if(i%3===0)tree(x-26,y+137,between(1,1.31),choose(['willow','bare','pine']));if(i%4===2)stone(x+63,y+121,1.1,'rocks')}
+for(const [x,y] of [[11300,338],[10430,335]]){prop(x,y,1.08,sedan);person(x-50,y+6,1.07,'porter',-1);person(x+54,y+4,1.07,'porter',-1);person(x+82,y+7,1.03,'woman',-1);animal(x-90,y+12,.94,'donkey')}
+// A few carefully spaced foreground marks bind the otherwise very long ground plane.
+for(let i=0;i<56;i++){const x=i*229+between(0,90);if(Math.abs(x-7150)<400)continue;const seed=uid+957;if(i%3!==0)stone(x,between(510,585),between(.68,1.18),i%2?'rocks':'reeds');else prop(x,between(490,560),1,()=>fence(3+seed%4))}
+// Featured tableaux are unique arrangements rather than another repeating street tile.
+if(window.Vignettes)for(const [name,seed,xx,yy,ss] of [['country',36,11530,426,1.27],['quay',47,8910,Land.farBank(8910)+3,1.08],['quay',62,6778,Land.farBank(6778)-2,.86],['tea',75,7435,234,.86],['market',841,1230,cityRoad(1230)-15,1.14],['tea',925,1463,cityRoad(1463)-7,.93]])prop(xx,yy,ss,()=>Vignettes[name](seed),240);
+groups.sort((a,b)=>a.depth-b.depth||a.id-b.id);
+}
+function nodeSVG(){return document.createElementNS(ns,'g')}
+function init(){document.getElementById('art-defs').innerHTML=Land.defs();const style=document.createElement('style');style.textContent=[Fig.motionCSS,window.Spectacle?.css,window.Vignettes?.css].join('\n');document.head.appendChild(style);compose()}
+function update(left,right){const back=document.getElementById('land-back'),front=document.getElementById('scene');const lo=Math.max(0,left-100),hi=Math.min(W,right+100),a=Math.floor(lo/TILE),b=Math.floor(hi/TILE);for(const [key,g] of tiles)if(key<a||key>b){g.remove();tiles.delete(key)}for(let n=a;n<=b;n++)if(!tiles.has(n)){let g=nodeSVG(),x=n*TILE,x1=Math.min(x+TILE,W),id='section-'+n;g.innerHTML=`<defs><clipPath id="${id}"><rect x="${x}" width="${x1-x+.05}" height="600"/></clipPath></defs><g clip-path="url(#${id})">${Land.terrain(x,x1)}${Land.far(x,x1)}${x<4080?cityRoadArt(x,Math.min(x1,4080)):''}</g>`;back.appendChild(g);tiles.set(n,g)}
+let last=null,needed=new Set();for(let i=groups.length-1;i>=0;i--){const o=groups[i];if(o.x+o.reach<lo||o.x-o.reach>hi)continue;needed.add(o.id);let g=objects.get(o.id);if(!g){g=nodeSVG();g.setAttribute('transform',`translate(${round(o.x)} ${round(o.y)}) scale(${round(o.s)})`);let code=cache.get(o.id);if(code===undefined){code=o.make();cache.set(o.id,code);if(cache.size>580)cache.delete(cache.keys().next().value)}g.innerHTML=code;front.insertBefore(g,last);objects.set(o.id,g)}last=g}for(const [id,g] of objects)if(!needed.has(id)){g.remove();objects.delete(id)}}
+window.ScrollArt={W,H,init,update};
+})();

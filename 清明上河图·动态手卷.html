@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f4ed">
+<title>清明上河图 · 观宋数字手卷馆</title>
+<style>@keyframes traverse{0%{opacity:0;transform:translate(0,0)}8%{opacity:1}92%{opacity:1}100%{opacity:0;transform:translate(var(--dist),var(--rise))}}.travel{animation:traverse var(--time) linear var(--phase) infinite}:root{color-scheme:light;--paper:#f7f5ef;--ink:#302e27;--mute:#716e61;--red:#904837;--line:#d5d0c2;--serif:"Noto Serif CJK SC","Songti SC","STSong","SimSun",serif;--sans:system-ui,"Microsoft YaHei",sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400}.icons{width:0;height:0;position:absolute;pointer-events:none}button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,.art-window:focus-visible{outline:2px solid var(--red);outline-offset:3px}button:disabled{opacity:.3;cursor:default}button:hover:not(:disabled){color:var(--red)}button svg,.brand svg{display:block;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}button[aria-pressed=true]:not(.motion){color:var(--red)}.masthead{border-bottom:1px solid var(--line)}.mast-inner,.page{max-width:1680px;margin:auto;padding-inline:clamp(16px,4.4vw,78px)}.mast-inner{height:65px;display:flex;align-items:center;justify-content:space-between}.brand,.mast-right,.collection,.about-open,.title-row,.viewer-head,.view-name,.controls,.controls-left,.controls-right,.icon-text,.motion,.zoom,.position,.atlas-head,.index-titles,.stepper,.scene-line,footer,.dialog-head{display:flex;align-items:center}.brand{gap:12px}.brand svg{width:36px;height:36px;color:var(--red);stroke-width:2.4;stroke-linecap:square;stroke-linejoin:miter}.brand>span{font:700 23px/1 var(--serif);letter-spacing:.15em}.brand-sub{font:12px/1 var(--sans);letter-spacing:.18em;border-left:1px solid var(--line);margin-left:13px;padding-left:14px;color:#625f51}.mast-right{gap:27px;font-size:12px}.collection{gap:10px;color:var(--mute)}.collection i{width:12px;height:1px;background:#afa99b}.about-open{padding:7px 0 7px 20px;gap:8px;border-left:1px solid var(--line)}.intro{display:flex;justify-content:space-between;align-items:flex-end;margin:clamp(22px,3vh,40px) 0 22px}.kicker{display:flex;align-items:center;gap:9px;font:600 10px/1.5 var(--sans);color:var(--red);letter-spacing:.16em;margin:0}.kicker span{width:23px;height:2px;background:var(--red)}.kicker b{color:#b3a99a;font-weight:400}.title-row{gap:14px;margin:8px 0 7px}h1,h2,p{margin:0}h1{font:600 clamp(36px,3.8vw,61px)/1.14 var(--serif);letter-spacing:.07em}.tiny-seal{color:var(--red);border:1px solid currentColor;outline:1px solid #ac7566;outline-offset:-3px;padding:3px 4px;font:700 12px/1.03 var(--serif);transform:rotate(-3deg)}.subtitle{display:flex;align-items:center;gap:10px;color:var(--mute);font:13px/1.6 var(--sans);letter-spacing:.04em}.subtitle span{height:1px;width:16px;background:#b0a998}.intro-note{border-left:2px solid #baa47a;padding:2px 0 2px 15px;margin:0 1px 3px;text-align:left;display:grid;gap:7px}.intro-note b{font:500 18px/1.25 var(--serif);letter-spacing:.08em}.intro-note span{font-size:11px;color:var(--mute)}.viewer{background:#fbfaf6;border:1px solid #cfc9b9;box-shadow:0 2px 6px #49391307}.viewer-head{padding:0 17px;height:38px;justify-content:space-between}.view-name{gap:10px;font:600 12px/1 var(--serif);letter-spacing:.1em}.ruby{width:6px;height:6px;background:var(--red);transform:rotate(45deg)}.view-name i{height:10px;width:1px;background:var(--line)}.view-name small,.index-titles>span{font:500 9px/1 var(--sans);letter-spacing:.18em;color:#827968}.icon-text,.motion{gap:7px;white-space:nowrap;font-size:12px}.viewer-head .icon-text{color:var(--mute);font-size:11px}.viewer-head .icon-text svg{width:14px;height:14px}.art-frame{border-block:1px solid #baaa83;position:relative;background:#d9c297}.art-window{height:clamp(320px,46.5vh,670px);overflow:hidden;touch-action:none;cursor:grab;user-select:none;position:relative}.art-window.dragging{cursor:grabbing}.art-window svg{display:block;width:100%;height:100%}.art-frame:after{content:"";pointer-events:none;position:absolute;inset:0;box-shadow:inset 0 4px 10px #5a411917,inset 0 -2px 6px #5a411916}.controls{justify-content:space-between;padding:11px 16px 5px;gap:12px}.controls-left,.controls-right{gap:13px}.motion{background:#844333;color:#fffaf1;padding:8px 12px;border:1px solid #844333;line-height:1;border-radius:2px}.motion:hover:not(:disabled){color:#fff;background:#683426}.motion svg{width:13px;height:13px;stroke-width:2.4}.rule{width:1px;height:15px;background:var(--line)}.gesture{font-size:11px;color:var(--mute)}.zoom{border:1px solid var(--line);border-radius:2px;height:28px}.zoom button{font-family:var(--sans);min-width:28px;height:25px;line-height:1;font-size:17px}.zoom #scale{font-size:10px;font-variant-numeric:tabular-nums;color:#615c50;padding-inline:4px}.position{padding:4px 17px 10px;gap:10px;color:var(--mute);font-size:10px;letter-spacing:.1em}.position input{--pos:44%;accent-color:var(--red);appearance:none;flex:1;min-width:0;height:16px;margin:0;background:linear-gradient(to right,#aa7566 0 var(--pos),#d5cfbe var(--pos) 100%) center / 100% 2px no-repeat;cursor:pointer}.position input::-webkit-slider-thumb{appearance:none;width:9px;height:9px;background:#914b3d;transform:rotate(45deg);border:1px solid #f9f5ed;outline:1px solid #ab7969}.position input::-moz-range-thumb{width:9px;height:9px;background:#914b3d;border:1px solid #f9f5ed;transform:rotate(45deg)}.atlas{margin-top:20px}.atlas-head,.dialog-head{justify-content:space-between}.index-titles{gap:12px}.index-titles h2{font:600 21px/1.25 var(--serif);letter-spacing:.08em}.stepper{gap:6px}.stepper>span{font:11px/1 Georgia,serif;letter-spacing:.13em;color:#776b58;margin-right:6px}.stepper button,.dialog-head button{border:1px solid var(--line);width:26px;height:26px;display:grid;place-items:center}.stepper svg{width:12px;height:12px}.chapters{margin-top:10px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line);background:#faf9f4}.chapter{min-width:0;text-align:left;display:flex;align-items:center;gap:clamp(6px,1vw,15px);padding:12px clamp(7px,1.4vw,24px);position:relative;border-left:1px solid var(--line)}.chapter:first-child{border-left:0}.chapter[aria-current=true]{background:#eee6d8;color:#6d3529}.chapter[aria-current=true]:after{content:"";position:absolute;height:2px;bottom:-1px;left:0;right:0;background:var(--red)}.chapter .num{font:italic 14px/1 Georgia,serif;color:#988873}.chapter span:last-child{font:600 17px/1.3 var(--serif);letter-spacing:.055em;white-space:nowrap}.scene-line{gap:13px;margin:12px 0 15px}.scene-label{font:10px/1.2 var(--sans);letter-spacing:.08em;border-right:1px solid var(--line);padding-right:12px;color:var(--red);white-space:nowrap}.scene-line p{font:13px/1.6 var(--serif);color:#676052}footer{border-top:1px solid var(--line);justify-content:space-between;padding:13px 0 17px;color:#787164;font:10px/1.4 var(--sans);letter-spacing:.09em}footer i{font-style:normal;color:#aaa18f;margin:0 5px}dialog{width:min(460px,calc(100vw - 32px));padding:28px;background:var(--paper);color:var(--ink);border:1px solid #baaf99;box-shadow:0 20px 100px #19170e40}dialog::backdrop{background:#3b322766}dialog h2{font:600 27px/1.4 var(--serif);margin:15px 0}dialog p{font:14px/1.85 var(--sans);margin:12px 0;color:#635b4e}dialog a{color:var(--red);font-size:13px}body.focused{overflow:hidden}body.focused .viewer{position:fixed;z-index:10;inset:0;display:flex;flex-direction:column}body.focused .art-frame{flex:1;min-height:0}body.focused .art-window{height:100%}body.focused .viewer-head{flex:none}body.focused .controls,body.focused .position{flex:none}body.paused #art *,body.paused #art *::after{animation-play-state:paused!important}@media(min-width:1800px){.art-window{height:min(51vh,760px)}}@media(max-width:760px){.collection,.intro-note,.gesture{display:none}.mast-inner{height:53px}.about-open{border:0;padding-left:0}.intro{margin:21px 0 14px}.brand-sub{font-size:10px}.title-row{margin:7px 0}.art-window{height:clamp(310px,49svh,540px)}.controls{padding:10px 9px 4px;gap:5px}.controls-left,.controls-right{gap:6px}.rule{display:none}.viewer-head{padding:0 10px}.position{padding-inline:10px}.atlas{margin-top:16px}.chapter{padding:9px 2px;flex-direction:column;align-items:center;gap:5px}.chapter .num{font-size:11px}.chapter span:last-child{font-size:14px;letter-spacing:0}.index-titles h2{font-size:19px}.stepper{gap:4px}.scene-line{gap:8px;align-items:baseline}.scene-line p{font-size:12px}.page{padding-inline:12px}.position input{height:20px}.motion{padding:8px}.icon-text{gap:4px}}@media(max-width:360px){.brand-sub{display:none}.chapter span:last-child{font-size:12px}.controls-left,.controls-right{gap:2px}.zoom button{min-width:23px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="icons"><defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8 19 12 7 19.2Z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path d="M7.5 5v14m9-14v14"/></symbol>
+<symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol><symbol id="i-shrink" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5m0 6h-5v5m-11-5h5v5"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 3 5v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-2-1-6-1-9 1v13"/></symbol><symbol id="i-tour" viewBox="0 0 24 24"><path d="M5 5h14a2 2 0 0 1 2 2v3M19 19H5a2 2 0 0 1-2-2v-3m15-7 3 3 2-3M6 17l-3-3-2 3"/></symbol>
+<symbol id="i-mark" viewBox="0 0 40 40"><path d="M4.5 4.5h31v31h-31zM8 9h10v4h-5v3h6v3H8m1 5h9v7H8m14-22h9v4h-6v3h6v14h-4V19h-5v12m-2-24v26"/></symbol>
+</defs></svg>
+<header class="masthead"><div class="mast-inner"><div class="brand"><svg aria-hidden="true"><use href="#i-mark"/></svg><span>观宋<span class="brand-sub">数字手卷馆</span></span></div><div class="mast-right"><span class="collection">藏品展厅 <i></i> 手卷系列</span><button id="about-open" class="about-open"><svg aria-hidden="true"><use href="#i-book"/></svg>作品手记</button></div></div></header>
+<main class="page"><div class="intro"><div><p class="kicker"><span></span> 宋画长卷 <b>/</b> SONG DYNASTY HANDSCROLLS</p><div class="title-row"><h1>清明上河图</h1><span class="tiny-seal" aria-label="活卷">活<br>卷</span></div><p class="subtitle">北宋 · 张择端原作 <span></span> 交互式矢量重绘</p></div><div class="intro-note"><b>一卷汴京，百业烟火。</b><span>循水入城，展读十二世纪的市井日常。</span></div></div>
+<section class="viewer" id="viewer" aria-label="交互手卷阅览器"><div class="viewer-head"><div class="view-name"><span class="ruby"></span>画心展阅 <i></i><small>SCROLL VIEW</small></div><button id="focus" class="icon-text" aria-label="进入专注观画" aria-pressed="false"><svg aria-hidden="true"><use href="#i-expand"/></svg><span>专注观画</span></button></div>
+<div class="art-frame"><div class="art-window" id="canvas" tabindex="0" role="region" aria-label="可拖动的矢量手卷；左右键平移，上下键在放大时纵向平移，加减键缩放">
+<svg id="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet" aria-label="宋代汴京市集、木拱虹桥与汴河舟船的原创矢量重绘" role="img"><defs id="art-defs"></defs><g id="land-back"></g><g id="scene"></g></svg>
+<noscript>请启用 JavaScript 以绘制这幅电子手卷。</noscript></div></div>
+<div class="controls"><div class="controls-left"><button id="motion" class="motion" aria-pressed="true"><svg aria-hidden="true"><use href="#i-pause"/></svg><span>暂停人物</span></button><span class="rule"></span><button id="tour" class="icon-text" aria-pressed="false"><svg aria-hidden="true"><use href="#i-tour"/></svg><span>自动展卷</span></button></div><div class="controls-right"><span class="gesture">拖动画面移卷 · 滚轮缩放</span><div class="zoom"><button id="minus" aria-label="缩小">−</button><button id="scale" title="恢复适高视图">100%</button><button id="plus" aria-label="放大">+</button></div></div></div>
+<div class="position"><span>卷首</span><input id="progress" type="range" min="0" max="1000" step="1" aria-label="阅读进度，从卷首至卷尾"><span>卷尾</span></div></section>
+<section class="atlas" aria-label="画卷场景导航"><div class="atlas-head"><div class="index-titles"><h2>画卷索引</h2><span>SCENE INDEX</span></div><div class="stepper"><span id="chapter-no">03 / 05</span><button id="prev" aria-label="上一景"><svg aria-hidden="true"><use href="#i-left"/></svg></button><button id="next" aria-label="下一景"><svg aria-hidden="true"><use href="#i-right"/></svg></button></div></div><div id="chapters" class="chapters"></div><div class="scene-line"><span class="scene-label">此间景致</span><p id="description" aria-live="polite"></p></div></section>
+<footer><span>观宋 <i>/</i> 数字手卷馆</span><span>纯代码绘制 <i>·</i> 非原作影像</span></footer></main>
+<dialog id="about"><div class="dialog-head"><span class="kicker">CURATOR’S NOTE</span><button id="about-close" aria-label="关闭手记"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div><h2>这幅手卷如何绘成</h2><p>这里展示的是受张择端《清明上河图》启发的代码重绘，不是原作扫描件。屋瓦、木构、柳枝、舟船与人物均由矢量路径生成；画中没有嵌入、加载或描摹叠放的图片。</p><p>画心按故宫博物院著录的横 528 厘米、纵 24.8 厘米等比例建立。展读顺序自右向左：由郊野入汴河，经虹桥而抵城门街市。具体人物、店铺、细节与动作是重构，并非逐笔对应。</p><p>拖动或使用方向键移卷，双击切换细看倍率。移动端可用双指缩放。暂停人物可定格画面，专注观画可隐藏页面其余部分。</p><a href="https://intl.dpm.org.cn/Ceramics/63986.html" target="_blank" rel="noopener noreferrer">查阅故宫博物院藏品说明 ↗</a></dialog>
+<script>
+(function () {
+  'use strict';
+
+  const W = 12774, H = 600, id = 'qms-land-', ink = '#655b43';
+  const sin = Math.sin, cos = Math.cos, PI = Math.PI;
+  const n = v => String(Math.round(v * 10) / 10);
+  const xy = (x, y) => n(x) + ' ' + n(y);
+  const pt = p => xy(p[0], p[1]);
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const blend = (a, b, t) => [lerp(a[0], b[0], t), lerp(a[1], b[1], t)];
+  const clamp = (v, a, b) => Math.max(a, Math.min(v, b));
+  const path = (d, attr) => d ? '<path d="' + d + '" ' + attr + '/>' : '';
+  const line = (d, c, w, o) => path(d, 'fill="none" stroke="' + c + '" stroke-width="' + w + '" stroke-linecap="round" stroke-linejoin="round" opacity="' + o + '"');
+  const pigment = (d, c, o) => path(d, 'fill="' + c + '" opacity="' + o + '"');
+  const group = (inner, tr, o) => '<g transform="' + tr + '" opacity="' + o + '">' + inner + '</g>';
+  const move = (x, y) => 'translate(' + xy(x, y) + ')';
+  const seg = (x, y, u, v) => 'M' + xy(x, y) + 'l' + xy(u, v);
+  function hash(v) {
+    v = Math.imul(v ^ (v >>> 16), 0x21f0aaad);
+    v = Math.imul(v ^ (v >>> 15), 0x735a2d97);
+    return (v ^ (v >>> 15)) >>> 0;
+  }
+  function random(seed, salt) {
+    let s = 2166136261;
+    const text = String(seed);
+    for (let j = 0; j < text.length; j++) s = Math.imul(s ^ text.charCodeAt(j), 16777619);
+    s = hash(s ^ salt);
+    return () => hash(s = (s + 0x9e3779b9) >>> 0) / 4294967296;
+  }
+  function curve(ps) {
+    let d = 'M' + pt(ps[0]);
+    for (let i = 1; i < ps.length - 1; i++) d += 'Q' + pt(ps[i]) + ' ' + pt(blend(ps[i], ps[i + 1], 0.5));
+    return d + 'L' + pt(ps[ps.length - 1]);
+  }
+  // 枝条两侧分别收锋，分叉处不以粗圆线封头。
+  function wood(ps, widths) {
+    const left = [], right = [];
+    ps.forEach((p, i) => {
+      const a = ps[Math.max(i - 1, 0)], b = ps[Math.min(i + 1, ps.length - 1)];
+      const dx = b[0] - a[0], dy = b[1] - a[1], k = widths[i] / (Math.hypot(dx, dy) || 1);
+      left.push([p[0] - dy * k, p[1] + dx * k]);
+      right.push([p[0] + dy * k, p[1] - dx * k]);
+    });
+    return curve(left) + curve(right.reverse()).replace('M', 'L') + 'Z';
+  }
+  function tree(seed, kind) {
+    if (!['willow', 'pine', 'bare', 'elm'].includes(kind)) kind = 'elm';
+    const r = random(seed, { willow: 327, pine: 647, bare: 829, elm: 419 }[kind]);
+    const willow = kind === 'willow', pine = kind === 'pine', bare = kind === 'bare';
+    const scale = .76 + .41 * r(), mirror = r() < .5 ? -1 : 1;
+    const lean = (r() - .46) * (willow ? 34 : 25), twist = 4 + r() * (pine ? 15 : 9);
+    const trunk = [[0, 0], [-twist * .44, -13], [twist * .23 + lean * .16, -36], [lean * .4 + twist, -53], [lean * .57 - twist * .22, -77], [lean * .83 + twist * .54, -99], [lean, -118 - r() * 8]];
+    const radius = willow ? 4.9 : pine ? 4.3 : 3.8;
+    let bark = '', roots = '', boughs = '', twigs = '', twigsLight = '', veils = '', cones = '';
+    const leaves = ['', '', ''];
+    function foliage(x, y, dx, depth) {
+      const broad = 4 + 3 * r(), high = 3 + 2.5 * r();
+      if (r() < .4) veils += 'M' + xy(x - broad, y) + 'q' + xy(2, -high) + ' ' + xy(broad * .8, -high * .65) + 'q' + xy(broad, -2) + ' ' + xy(broad * 1.25, 2) + 'q' + xy(-broad * .7, high) + ' ' + xy(-broad * 2.05, high * .65 - 2) + 'Z';
+      for (let j = 0; j < 8 + depth * 2; j++) {
+        const a = r() * 2 * PI, t = Math.sqrt(r()), px = x + cos(a) * t * broad, py = y + sin(a) * t * high;
+        const side = r() < .26 ? -dx : dx, w = (.7 + r() * 1.35) * side, h = -1.1 - r() * 2.5;
+        leaves[(r() * 3) | 0] += 'M' + xy(px, py) + 'q' + xy(w * .07, h * .86) + ' ' + xy(w, h) + 'q' + xy(.1, -h * .77) + ' ' + xy(-w, -h) + 'Z';
+      }
+    }
+    function needles(x, y, side) {
+      const count = 8 + Math.floor(r() * 4), turn = (r() - .5) * .7;
+      for (let j = 0; j < count; j++) {
+        const a = -.2 - j * 2.9 / count + turn + (r() - .5) * .23, len = 3.2 + r() * 5.6;
+        leaves[(r() * 3) | 0] += seg(x + (r() - .5) * 1.6, y, side * cos(a) * len, sin(a) * len);
+      }
+      if (r() < .13) cones += seg(x, y + .4, -.3, 2.6);
+    }
+    function streamer(x, y, side, depth) {
+      const reach = Math.min(-y - 2, (16 + 34 * r()) * depth), wind = side * (2.2 + r() * 5) + 2;
+      const swing = 2 + r() * 3.7, phase = r() * 1.2;
+      const point = t => [x + wind * t + swing * (sin(2.8 * t + phase) - sin(phase)), y + reach * t];
+      const d = curve([point(0), point(.23), point(.52), point(.78), point(1)]);
+      if (r() < .47) twigsLight += d; else twigs += d;
+      const step = .12 + .055 * r();
+      for (let t = .11 + .07 * r(), k = 0; t < .98; t += step, k++) {
+        const p = point(t), w = (k % 2 ? -1 : 1) * (1.2 + r() * 1.85), h = 2.3 + 2.7 * r();
+        leaves[(r() * 3) | 0] += 'M' + pt(p) + 'q' + xy(w, h * .25) + ' ' + xy(w * .78, h) + 'q' + xy(-w * .64, -h * .22) + ' ' + xy(-w * .78, -h) + 'Z';
+      }
+    }
+    const limbs = pine ? 8 : 9;
+    for (let i = 0; i < limbs; i++) {
+      const t = (.23 + .69 * (i + r() * .56) / limbs) * (trunk.length - 1);
+      const start = blend(trunk[Math.floor(t)], trunk[Math.ceil(t)], t % 1);
+      const side = (i + (seed === undefined ? 1 : 0)) % 2 ? -1 : 1;
+      const span = (pine ? 40 : willow ? 39 : 36) * (.74 + .42 * r()) * (1 - .47 * i / limbs);
+      const rise = (pine ? 6 + r() * 10 : 16 + r() * 16) * (1 - .22 * i / limbs);
+      const p = [start, [start[0] + side * span * .24, start[1] - rise * .18 + (pine ? 5 : 2)], [start[0] + side * span * .51, start[1] - rise * .8], [start[0] + side * span * .77, start[1] - rise * .75 - 3 * r()], [start[0] + side * span, start[1] - rise]];
+      boughs += wood(p, [1.45 - i * .059, 1.22, .86, .53, .13]);
+      for (let k = 0; k < (pine ? 4 : 5); k++) {
+        const u = 1.1 + k * .58 + r() * .27, base = blend(p[u | 0], p[(u | 0) + 1], u % 1);
+        const dir = k === 1 && r() < .72 ? -side : side, len = 4 + 10 * r(), lift = pine ? 2 + r() * 5 : 4 + r() * 9;
+        const a = [base[0] + dir * len * .36, base[1] - lift * .35], tip = [base[0] + dir * len, base[1] - lift];
+        twigs += curve([base, a, [tip[0] - dir * 2, tip[1] + 1], tip]);
+        if (willow) {
+          streamer(tip[0], tip[1], dir, .85 + r() * .27);
+          if (r() < .7) streamer(a[0], a[1], dir, .7 + r() * .27);
+        } else {
+          for (let j = 0; j < 3; j++) {
+            const fork = j === 0 ? a : tip, sign = j === 2 ? -dir : dir;
+            const v = (2.1 + r() * 4.7) * sign, h = -(2 + r() * (pine ? 4.2 : 7.5));
+            const end = [fork[0] + v, fork[1] + h];
+            twigsLight += curve([fork, [fork[0] + v * .74, fork[1] + h * .25], end]);
+            if (pine) needles(end[0], end[1], dir);
+            else if (!bare && (j !== 1 || r() < .55)) foliage(end[0], end[1], dir, j % 2);
+            else {
+              twigsLight += 'M' + pt(end) + 'q' + xy(v * .2, -2.2) + ' ' + xy(v * .04, -3.5 - r() * 3.8);
+              if (r() < .5) twigsLight += seg(end[0] - v * .19, end[1] + 1, -v * .24, -3 - 3 * r());
+            }
+          }
+        }
+      }
+    }
+    for (let k = 0; k < (pine ? 5 : 4); k++) {
+      const a = trunk[6], x = a[0] + (r() - .5) * 13, y = a[1] - 1 - r() * 8;
+      twigs += curve([trunk[5], [a[0] + k - 2, a[1] + 5], [x, y]]);
+      if (pine) needles(x, y, 1); else if (willow) streamer(x, y, k % 2 ? -1 : 1, .7); else if (!bare) foliage(x, y, k % 2 ? -1 : 1, 0);
+    }
+    const widths = [radius * 1.27, radius, radius * .92, radius * .75, radius * .54, radius * .35, .31];
+    for (let j = 0; j < 23; j++) {
+      const k = Math.floor(r() * 5), a = trunk[k], b = trunk[k + 1], t = r() * .83, u = Math.min(t + .18 + .45 * r(), .98);
+      const start = blend(a, b, t), end = blend(a, b, u), offset = (r() - .55) * widths[k] * 1.4;
+      bark += curve([[start[0] + offset, start[1]], [(start[0] + end[0]) * .5 + offset - .8, (start[1] + end[1]) * .5], [end[0] + offset * .91 + .3, end[1]]]);
+    }
+    for (let j = 0; j < 5; j++) {
+      const dir = j % 2 ? -1 : 1, len = dir * (4 + r() * 7);
+      roots += 'M' + xy(dir * (1 + r() * 2), -5 - r() * 4) + 'q' + xy(dir, 6) + ' ' + xy(len * .68, 7) + 'l' + xy(len * .46, 1.5 - r() * 3);
+    }
+    const trunkD = wood(trunk, widths);
+    let out = pigment(veils, '#a1a077', .36) + path(boughs, 'fill="#827357" stroke="#6d614b" stroke-width=".46" stroke-linejoin="round"') + path(trunkD, 'fill="' + (pine ? '#a38a69' : '#b7a07b') + '" stroke="' + ink + '" stroke-width="1.02" stroke-linejoin="round"') + line(bark, '#746248', .65, .86) + line(roots, ink, .87, .9) + line(twigs, willow ? '#777556' : ink, willow ? .55 : .77, .88) + line(twigsLight, willow ? '#8c8964' : '#71674e', willow ? .44 : .54, .85);
+    const colors = pine ? ['#646c53', '#7d8060', '#525f4d'] : willow ? ['#858657', '#a49c68', '#757e57'] : ['#707854', '#989463', '#82815a'];
+    leaves.forEach((d, i) => { out += pine ? line(d, colors[i], .57, .85) : pigment(d, colors[i], .88); });
+    return group(out + line(cones, '#716047', 1.3, .9), 'scale(' + (scale * mirror).toFixed(3) + ' ' + scale.toFixed(3) + ')', 1);
+  }
+
+  function field(seed) {
+    const r = random(seed, 1349), length = 115 + r() * 16, skew = 43 + 9 * r(), height = 29 + r() * 6;
+    const project = (u, v) => [skew * (1 - v) + u * length, v * height + (1 - u) * 10 + 1.7 * sin(u * 4 + v)];
+    let beds = '', earth = '', sprigs = '', glints = '';
+    const tiles = 3 + (r() * 2 | 0);
+    for (let i = 0; i < tiles; i++) {
+      const a = i / tiles + .014, b = (i + 1) / tiles - .022, band = [project(a, 0), project(b, 0), project(b, 1), project(a, 1)];
+      beds += pigment('M' + band.map(pt).join('L') + 'Z', ['#bdad7c', '#aaab7b', '#c6b281', '#abad80'][i], .52);
+      earth += curve([band[0], project(a, .53), band[3], project((a + b) / 2, 1.02), band[2]]) + curve([band[0], project((a + b) / 2, 0), band[1]]);
+      for (let j = 1; j <= 4; j++) {
+        const u = lerp(a, b, j / 5), tip = .06 + .08 * r(), end = .88 + .08 * r();
+        earth += curve([project(u, tip), project(u + .004, .52), project(u, end)]);
+        for (let k = 0; k < 7; k++) {
+          const p = project(u, lerp(tip, end, (k + r() * .7) / 7));
+          sprigs += 'M' + pt(p) + 'l' + xy(-.8 - r(), -1.2 - r() * 2.2) + 'm' + xy(1, 1.6) + 'l' + xy(1.3 + r(), -1.6 - r() * 1.8);
+        }
+      }
+      glints += curve([project(a, 1.09), project(a + .05, 1.07), project(b, 1.06)]);
+    }
+    return beds + line(earth, '#8f805d', .74, .77) + line(glints, '#e8d4a7', 1.35, .76) + line(sprigs, '#79805b', .8, .84);
+  }
+  function rocks(seed) {
+    const r = random(seed, 2143); let stones = '', cracks = '', chips = '';
+    for (let i = 0; i < 4; i++) {
+      const x = (i - 1.5) * 6 + (r() - .5) * 5, y = i * .63 - 1, w = 4 + r() * 7, h = (4 + r() * 7) * (i === 3 ? .59 : 1);
+      const hull = [[x - w, y], [x - .69 * w, y - h * .59], [x - w * .23, y - h], [x + w * .38, y - h * .86], [x + w * .83, y - h * .4], [x + w, y - .5], [x + w * .16, y + 1.1]];
+      stones += path('M' + hull.map(pt).join('L') + 'Z', 'fill="' + ['#b9ac89', '#cabe9a', '#c5b48d', '#bfaf89'][i] + '" stroke="#796e52" stroke-width=".8" stroke-linejoin="round"');
+      stones += pigment('M' + [hull[1], hull[2], [x - .3 * w, y - h * .31], hull[6], hull[0]].map(pt).join('L') + 'Z', '#a19675', .5);
+      cracks += curve([hull[2], [x - .03 * w, y - h * .71], [x - .32 * w, y - h * .35], [x - .13 * w, y - h * .12]]);
+      for (let j = 0; j < 4; j++) chips += seg(x + (r() - .5) * w, y - 1.5 - r() * h * .48, 1.2 + r(), -1.1 - r());
+    }
+    return stones + line(cracks, '#796f57', .67, .82) + line(chips, '#8a7d61', .46, .81);
+  }
+  function reeds(seed) {
+    const r = random(seed, 3271); let stems = '', blades = '', ears = '';
+    for (let i = 0; i < 21; i++) {
+      const x = (r() - .5) * 15, y = (r() - .5) * 3.1, v = 7 + r() * 20, u = (r() - .42) * 20;
+      stems += 'M' + xy(x, y) + 'q' + xy(u * .16, -v * .67) + ' ' + xy(u, -v);
+      blades += 'M' + xy(x, y) + 'q' + xy(u * .5 - 1, -v * .69) + ' ' + xy(u * 1.3 - 3, -v * .74) + 'q' + xy(-u * .68 + 1, v * .38) + ' ' + xy(3 - u * 1.3, v * .74) + 'Z';
+      if (i % 3 === 0) ears += seg(x + u, y - v, u * .16 + .5, -2.3 - r() * 2.4);
+    }
+    return pigment(blades, '#8a8963', .81) + line(stems, '#797c58', .69, .96) + line(ears, '#8a7657', 1.48, .9);
+  }
+
+  function ease(t) { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); }
+  const rip = x => 22 * sin(x / 381) + 15 * sin(x / 793 + .9) + 8 * cos(x / 167) + 3 * sin(x / 79);
+  const widthWave = x => 12 * sin(x / 238 + .7) + 11 * sin(x / 567) + 4 * cos(x / 124);
+  function farBank(x) { return 288 + rip(x) - rip(6940) + 435 * (ease((4250 - x) / 940) + ease((x - 10180) / 940)); }
+  const bridgeWidth = 395 - farBank(7360);
+  function nearBank(x) { return farBank(x) + bridgeWidth + widthWave(x) - widthWave(7360); }
+  function hasRiver(x) { return x >= 0 && x <= W && farBank(x) < H; }
+  function span(x0, x1) { return [clamp(Math.min(x0, x1), 0, W), clamp(Math.max(x0, x1), 0, W)]; }
+  // 岸形采样锁定世界网格，裁在两个采样点之间时只插值，不重新拟合岸线。
+  function grid(a, b) {
+    const out = [a];
+    for (let x = (Math.floor(a / 16) + 1) * 16; x < b; x += 16) out.push(x);
+    out.push(b); return out;
+  }
+  function gridY(x, fn) {
+    const a = Math.floor(x / 16) * 16;
+    return a === x ? fn(a) : lerp(fn(a), fn(a + 16), (x - a) / 16);
+  }
+  function cells(a, b, step, padding, cb) {
+    for (let i = Math.floor((a - padding) / step); i <= Math.floor((b + padding) / step); i++) cb(i, i * step);
+  }
+  const bankFace = x => farBank(x) + 6.8 + 2.2 * sin(x / 43) + 1.4 * cos(x / 17);
+  const bankFoot = x => nearBank(x) - 7.4 - 1.7 * sin(x / 32) - 2 * sin(x / 68);
+  const nearSilt = x => bankFoot(x) - 4.1 - 1.6 * cos(x / 35);
+  const farSilt = x => bankFace(x) + 2 + 1.4 * sin(x / 30);
+  function terrain(x0, x1) {
+    const [a, b] = span(x0, x1); if (!(b > a)) return '';
+    const rect = '<rect x="' + a + '" y="0" width="' + (b - a) + '" height="600" ', xs = grid(a, b);
+    const points = fn => xs.map(x => [x, gridY(x, fn)]);
+    const band = (top, bottom) => 'M' + points(top).concat(points(bottom).reverse()).map(pt).join('L') + 'Z';
+    let out = rect + 'fill="#e3cfa5"/>' + rect + 'fill="url(#' + id + 'ground)"/>';
+    let wash = '', waves = '', foam = '', hatching = '', lip = '', grass = '', ground = '', silt = '';
+    if (xs.some(x => farBank(x) < H + 12)) {
+      out += pigment(band(farBank, nearBank), '#cec8a5', 1) + pigment(band(bankFace, farSilt), '#acb098', .56) + pigment(band(nearSilt, bankFoot), '#b8b99b', .7) + pigment(band(farBank, bankFace), '#c4ad82', 1) + pigment(band(bankFoot, nearBank), '#cfb88b', 1) + line('M' + points(bankFace).map(pt).join('L'), '#8b8368', .8, .75) + line('M' + points(bankFoot).map(pt).join('L'), '#8c8264', .89, .74);
+    }
+    cells(a, b, 70, 75, (i, left) => {
+      const r = random(i, 6067);
+      for (let k = 0; k < 4; k++) {
+        const x = left + r() * 70, y = 235 + r() * 359, w = 8 + r() * 36;
+        if (y > farBank(x) - 7 && y < nearBank(x) + 6) continue;
+        ground += 'M' + xy(x, y) + 'q' + xy(w * .36, -2.8) + ' ' + xy(w, -1 - r() * 2.1);
+        if (r() < .48) grass += seg(x + 1, y, 1.3, -1.8) + seg(x + 3, y - .1, 2.6, -1.4);
+      }
+      for (let k = 0; k < 13; k++) {
+        const x = left + r() * 70, farY = bankFace(x), nearY = bankFoot(x), v = .06 + .86 * r(), y = lerp(farY, nearY, v);
+        const w = 5 + 22 * r(), sway = (r() - .5) * 1.6;
+        if (y > H + 4) continue;
+        const d = 'M' + xy(x, y) + 'q' + xy(w * .32, -.9 + sway) + ' ' + xy(w * .56, -.45 + sway) + 't' + xy(w * .44, sway * .36);
+        if (v < .26 || k % 4 === 1) foam += d; else waves += d;
+        if (k % 5 === 0) wash += 'M' + xy(x + w * .25, y + 2.2) + 'q' + xy(w * .41, -.8) + ' ' + xy(w * .85, -.85) + 'q' + xy(-w * .49, 1.7) + ' ' + xy(-w * .85, .85) + 'Z';
+      }
+      for (let k = 0; k < 11; k++) {
+        const x = left + r() * 70, back = k % 2 === 0, top = back ? farBank(x) : bankFoot(x), bottom = back ? bankFace(x) : nearBank(x);
+        if (top > H + 4) continue;
+        const w = 2 + r() * 9, h = (bottom - top) * (.35 + .46 * r());
+        hatching += 'M' + xy(x, top + 1) + 'q' + xy(-w * .26, h * .52) + ' ' + xy(-w, h);
+        if (k % 3 === 0) {
+          lip += 'M' + xy(x, top) + 'q' + xy(w, -.5) + ' ' + xy(w * 1.8, .3);
+          silt += seg(x - 1, bottom + .4, w * .63, -.35);
+        }
+        if (k % 4 === 0) for (let j = 0; j < 5; j++) {
+          const dx = r() * 6, y = back ? farBank(x + dx) : nearBank(x + dx);
+          grass += seg(x + dx, y - .5, r() * 3 - .8, -1 - r() * 3.5);
+        }
+      }
+    });
+    return out + pigment(wash, '#9da68d', .34) + line(waves, '#959c85', .65, .57) + line(foam, '#ede1bf', .89, .65) + line(hatching, '#94805b', .69, .66) + line(silt, '#e8d8b3', 1.05, .85) + line(lip, '#817857', .72, .8) + line(ground, '#ae9871', .71, .32) + line(grass, '#888362', .7, .77) + rect + 'fill="url(#' + id + 'silk)" pointer-events="none"/>';
+  }
+
+  function distantTree(seed) {
+    const r = random(seed, 9059), h = 12 + 11 * r(), w = h * (.2 + .11 * r());
+    let limbs = '', flecks = '', mist = '';
+    for (let k = 0; k < 7; k++) {
+      const side = k % 2 ? -1 : 1, t = .28 + k * .09, u = side * w * (1 - .47 * t) * (.79 + .45 * r());
+      const p = [u + 1.2 * t, -h * t - 3 - r() * 3];
+      limbs += curve([[t, -h * t + 1], [u * .6, -h * t -.6], p]);
+      mist += 'M' + xy(p[0] - 2.7, p[1] + .4) + 'q-1-2 1.5-3.3q2-2 4 .3q1.2 1.8-.6 3.1q-2.1 1.5-4.9-.1Z';
+      for (let j = 0; j < 5; j++) flecks += seg(p[0] + (r() - .5) * 5, p[1] + (r() - .5) * 3.6, .6 + r(), -1.1);
+    }
+    return pigment(mist, '#9c9d7c', .61) + line(curve([[0, 0], [-.8, -h * .33], [1, -h * .52], [.8, -h]]), '#7e7a60', 1, .9) + line(limbs, '#88846b', .64, .86) + line(flecks, '#87896a', .9, .83);
+  }
+  function far(x0, x1) {
+    const [a, b] = span(x0, x1); if (!(b > a)) return '';
+    let out = '';
+    cells(a, b, 178, 185, (i, left) => {
+      const r = random(i, 11059), x = left + 15 + r() * 66, y = 130 + 23 * sin(x / 457) + 11 * cos(x / 209) + r() * 34;
+      const w = 68 + r() * 99, rise = 3 + 12 * r();
+      const crest = [[x - 28, y + 2], [x - 11, y + 1], [x + w * .19, y - rise * .5], [x + w * .34, y - rise], [x + w * .64, y - rise * .77], [x + w * .87, y - 2], [x + w, y]];
+      const ridge = curve(crest), apron = 'q' + xy(-w * .22, 2.1) + ' ' + xy(-w * .41, 3.1) + 't' + xy(-w * .62 - 24, -.4) + 'Z';
+      out += pigment(ridge + apron, '#b2ad87', .33) + line(ridge, '#999779', .67, .55);
+      let earth = '', plants = '';
+      const count = 3 + Math.floor(r() * (x < 3400 ? 4 : 8));
+      for (let j = 0; j < count; j++) {
+        const t = .19 + .6 * r(), px = x + w * t, py = y - rise * sin(t * PI) + 1 + 3 * r(), s = (.48 + .61 * r()).toFixed(2);
+        plants += '<use href="#' + id + 'far-tree-' + (r() * 8 | 0) + '" transform="' + move(px, py) + ' scale(' + s + ')"/>';
+      }
+      for (let j = 0; j < 4; j++) {
+        const px = x + w * r(), py = y + 3 + 5 * r(), len = 6 + r() * 23;
+        earth += 'M' + xy(px, py) + 'q' + xy(len * .4, -1.25) + ' ' + xy(len, -1.7);
+      }
+      out += group(plants, 'translate(0 0)', .74) + line(earth, '#a79c76', .64, .67);
+      if (x > 3100 && r() < .53) {
+        const px = left + 8 + 31 * r(), py = y + 23 + r() * 24;
+        out += '<use href="#' + id + 'far-field-' + (r() * 3 | 0) + '" transform="' + move(px, py) + ' scale(.67 .43)" opacity=".51"/>';
+      }
+    });
+    return out;
+  }
+  function defs() {
+    const r = random(191, 13001); let pale = '', dark = '', slub = '';
+    for (let j = 0; j < 180; j++) {
+      const x = 3 + 138 * r(), y = 1 + 92 * r(), len = .8 + 3.1 * r();
+      if (j % 4 === 0) pale += seg(x, y, len, (r() - .5) * .35);
+      else if (j % 4 === 1) dark += seg(x, y, (r() - .5) * .34, len * .64);
+      else slub += seg(x, y, len * .39, -.13);
+    }
+    let out = '<linearGradient id="' + id + 'ground" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f1e1be" stop-opacity=".51"/><stop offset=".49" stop-color="#ead9b4" stop-opacity=".19"/><stop offset="1" stop-color="#b69b73" stop-opacity=".1"/></linearGradient>' + '<pattern id="' + id + 'silk" width="147" height="98" patternUnits="userSpaceOnUse">' + line(pale, '#fff1d0', .69, .4) + line(dark, '#9a845d', .45, .26) + line(slub, '#ae956d', .63, .26) + '</pattern>';
+    for (let j = 0; j < 8; j++) out += '<g id="' + id + 'far-tree-' + j + '">' + distantTree(j) + '</g>';
+    for (let j = 0; j < 3; j++) out += '<g id="' + id + 'far-field-' + j + '">' + field(j + 15) + '</g>';
+    return out;
+  }
+  window.Land = { tree, field, rocks, reeds, terrain, far, nearBank, farBank, hasRiver, defs };
+})();
+
+</script><script>
+(function () {
+  'use strict';
+
+  const ink = '#514833', dark = '#39392b', silk = '#e3cfa5';
+  const cedar = '#897252', reed = '#b7a47e', red = '#925e49';
+  const roofs = ['#85836b', '#848474', '#929079', '#838477'];
+  const walls = ['#ccba96', '#d7c5a3', '#c7b899', '#cfbc9c'];
+  const cloths = ['#b6ae90', '#ba9778', '#a2a594', '#c7b898'];
+
+  function random(seed) {
+    let h = 2166136261;
+    const s = String(seed);
+    for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+    return function () {
+      h = (h + 0x6d2b79f5) | 0;
+      let a = Math.imul(h ^ (h >>> 15), 1 | h);
+      a = (a + Math.imul(a ^ (a >>> 7), 61 | a)) ^ a;
+      return ((a ^ (a >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const pick = (r, values) => values[Math.floor(r() * values.length)];
+  const n = v => String(Math.round(v * 100) / 100);
+  const xy = p => n(p[0]) + ' ' + n(p[1]);
+  const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  const move = (a, x, y) => [a[0] + x, a[1] + y];
+  const line = pts => 'M' + pts.map(xy).join('L');
+  const seg = (a, b) => line([a, b]);
+  const samples = (count, fn) => Array.from({ length: count + 1 }, (_, i) => fn(i / count));
+  const path = (d, fill, stroke, w) => d ? '<path d="' + d + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + n(w) + '"/>' : '';
+  const pen = (d, color = ink, w = 0.65) => path(d, 'none', color, w);
+  const face = (pts, fill, color = ink, w = 0.85) => path(line(pts) + 'Z', fill, color, w);
+  const group = s => '<g stroke-linecap="round" stroke-linejoin="round">' + s + '</g>';
+  const project = (x, y) => (u, v, h) => [x + u + 0.80 * v, y + 0.105 * u - 0.52 * v - h];
+
+  function timber(a, b, w, color = cedar, edge = ink) {
+    const dx = b[0] - a[0], dy = b[1] - a[1], length = Math.hypot(dx, dy) || 1;
+    const x = -0.5 * w * dy / length, y = 0.5 * w * dx / length;
+    return face([move(a, x, y), move(b, x, y), move(b, -x, -y), move(a, -x, -y)], color, edge, 0.65);
+  }
+
+  function bracket(p, u, v, h, k) {
+    const outline = [[-5,4],[-5,2],[-3,2],[-2.5,0],[-1,0],[-1,-2],[1,-2],[1,0],[2.5,0],[3,2],[5,2],[5,4]];
+    return line(outline.map(a => p(u + a[0] * k, v, h + a[1] * k))) + 'Z';
+  }
+
+  // Strokes for the tea, wine and cloth trade marks; no font dependency.
+  const marks = [
+    'M1 2L9 2M3 1L3.3 3.5M6.9 1L6.6 3.4M2 6L5 3.6L8.4 5.7M2.3 7L7.6 7M5 5.8L4.9 10M3.4 8L1.9 9.4M6.4 8L8.2 9.3',
+    'M1 2L2.2 3M.8 4.7L2 5.4M1 9L2.5 6.9M3.4 2L9 2M5 2.4L5 4M7 2.5L7 4M3.8 4L8.6 4L8.4 9.5L3.8 9.5ZM5.2 4.3L5 6L4.3 6.7M6.8 4.3L6.8 6L8 6M4.3 7.9L8 7.9',
+    'M1 3L9 3M5 1L4.1 3.3L2.7 5.1L1.2 6M3.2 8.8L3.2 5.8L8.4 5.8L8.2 8.8L7 8.5M5.7 4.5L5.6 10'
+  ];
+  function mark(x, y, k, i, color = ink) {
+    return '<g transform="translate(' + xy([x, y]) + ') scale(' + n(k) + ')">' + pen(marks[i], color, 0.83) + '</g>';
+  }
+
+  function roof(r, p, width, v0, depth, plate, rise, hip, lift, thatch = false) {
+    const c = thatch ? '#ab9972' : pick(r, roofs);
+    function sheet(u, t, rear = false) {
+      const v = v0 + depth * (rear ? 1 - t / 2 : t / 2);
+      const z = plate + rise * (0.50 * t + 0.50 * t * t) + lift * Math.pow(Math.abs(u), 4) * (1 - t) * (1 - t);
+      return p(u * (width / 2 - hip * t), v, z);
+    }
+    const edge = (t, back) => samples(16, s => sheet(s * 2 - 1, t, back));
+    const slope = (u, back) => samples(7, t => sheet(u, t, back));
+    let out = face(edge(0, true).concat(slope(1, true).slice(1), [sheet(-1, 1)], slope(-1, true).reverse().slice(1)), c);
+    out += face(slope(1, true).concat(slope(1, false).reverse().slice(1)), thatch ? '#98886b' : '#767869');
+    let hips = '';
+    for (let i = 1; i < Math.ceil(depth / 3.5); i++) {
+      const a = mix(sheet(1, 0), sheet(1, 0, true), i / Math.ceil(depth / 3.5));
+      hips += seg(a, mix(a, sheet(1, 1), 0.76 + 0.18 * r()));
+    }
+    out += pen(hips, ink, 0.52);
+    out += face(edge(0, false).concat(slope(1, false).slice(1), [sheet(-1, 1)], slope(-1, false).reverse().slice(1)), c);
+    let seams = '', glints = '', courses = '', noses = '';
+    const count = Math.ceil(width / (thatch ? 1.7 : 3.45));
+    for (let i = 0; i < count; i++) {
+      const u = -1 + 2 * (i + 0.35 + 0.25 * r()) / count;
+      const end = thatch ? 0.25 + 0.75 * r() : 0.96;
+      const foot = sheet(u, 0);
+      seams += line([move(foot, 0, thatch ? r() * 2 : 0), ...samples(4, j => sheet(u, end * j)).slice(1)]);
+      if (i % 2 === 0) glints += seg(move(sheet(u, 0.08), 0.7, 0), move(sheet(u, 0.35 + r() * 0.4), 0.65, 0));
+      if (!thatch) {
+        noses += 'M' + xy(move(foot, -0.85, 0)) + 'q0.7 1.9 1.7 0.25';
+        const rows = Math.max(3, Math.round(rise / 4.3));
+        for (let j = 1; j < rows; j++) {
+          if (r() < 0.23) continue;
+          const t = (j + (i % 2) * 0.22) / rows;
+          courses += seg(sheet(u + 0.12 / count, t), sheet(Math.min(1, u + 1.6 / count), t + 0.01));
+        }
+      }
+    }
+    const front = edge(0, false);
+    out += face(front.concat(front.map(a => move(a, -0.15, 2.3)).reverse()), thatch ? '#9c8865' : '#686958', ink, 0.65);
+    out += pen(seams, thatch ? '#796c50' : '#616353', 0.6) + pen(glints, thatch ? '#c6b68d' : '#aea994', 0.56);
+    out += pen(courses, '#6d6e5c', 0.45) + pen(noses, '#b8ad8e', 0.53);
+    let ridge = seg(sheet(-1, 1), sheet(1, 1));
+    for (const sign of [-1, 1]) {
+      const tip = sheet(sign, 1), corner = sheet(sign, 0);
+      ridge += 'M' + xy(tip) + 'q' + xy([sign * 3, 0]) + ' ' + xy([sign * 4.3, -3]);
+      if (!thatch) ridge += 'M' + xy(corner) + 'q' + xy([sign * 2.2, 0]) + ' ' + xy([sign * 3.3, -2.7]);
+    }
+    return out + pen(ridge, dark, thatch ? 1.5 : 2.3) + pen(seg(move(sheet(-1, 1), 0, -0.6), move(sheet(1, 1), 0, -0.6)), '#c0b69b', 0.65);
+  }
+
+  function lattice(r, p, left, right, low, high, v, style) {
+    const q = (u, h) => p(u, v, h);
+    const cols = Math.max(2, Math.round((right - left) / (style ? 5.5 : 4)));
+    let fret = '';
+    for (let i = 1; i < cols; i++) {
+      const u = left + (right - left) * i / cols;
+      fret += seg(q(u, low), q(u, high));
+    }
+    if (style) {
+      for (let i = 0; i < cols; i++) {
+        const a = left + (right - left) * i / cols, b = left + (right - left) * (i + 1) / cols, m = (a + b) / 2;
+        fret += line([q(a, (low + high) / 2), q(m, high - 1), q(b, (low + high) / 2), q(m, low + 1), q(a, (low + high) / 2)]);
+      }
+    } else {
+      for (let i = 1; i < 4; i++) fret += seg(q(left, low + (high - low) * i / 4), q(right, low + (high - low) * i / 4));
+    }
+    return face([q(left, low), q(right, low), q(right, high), q(left, high)], pick(r, ['#a79c80', '#b8ac89', '#998f75'])) + pen(fret, '#655e47', 0.62);
+  }
+
+  function wares(r, x, y, k) {
+    let pots = '', rims = '', weave = '';
+    for (let i = 0; i < 4; i++) {
+      const a = i * 5 + 0.65 * r(), b = 0.32 * i, h = 2.8 + r() * 2.2;
+      if (i % 2) {
+        pots += 'M' + xy([a, b - h]) + 'q2.5 -0.8 4.6 0q-0.4 3.8 -2.3 4q-1.8 -0.2 -2.3 -4Z';
+        rims += 'M' + xy([a, b - h + 0.7]) + 'q2 0.7 4.6 -0.1';
+      } else {
+        pots += 'M' + xy([a + 1, b - h]) + 'h2v1q2.6 1 1.4 ' + n(h - 1.3) + 'q-2 1 -4 0q-1.1 -2 0.6 -3Z';
+      }
+    }
+    for (let i = 0; i < 5; i++) weave += 'M' + xy([22 + i * 1.6, -2.4]) + 'l1.2 3.2';
+    return '<g transform="translate(' + xy([x, y]) + ') scale(' + n(k) + ')">' + path(pots, '#beb59b', ink, 0.7) + pen(rims, ink, 0.44) + path('M21 -3Q25 -5 30 -2L28 1Q25 2 22 0Z', reed, ink, 0.7) + pen(weave, ink, 0.4) + '</g>';
+  }
+
+  function canopy(r, a, b, c, d) {
+    const color = pick(r, cloths), sag = 1.6;
+    function rim(t) { return move(mix(a, b, t), 0, sag * Math.sin(t * Math.PI)); }
+    let out = face(samples(12, rim).concat([c, d]), color);
+    let hem = '', seams = '';
+    for (let i = 0; i < 9; i++) {
+      const f = rim(i / 9), g = rim((i + 1) / 9);
+      hem += line([f, g, move(g, -0.2, 2.2)]) + 'Q' + xy(move(mix(f, g, 0.46), 0.1, 4.1 + r())) + ' ' + xy(move(f, 0, 2)) + 'Z';
+      if (i % 2) seams += seg(move(f, 0.7, -0.4), mix(d, c, i / 9));
+    }
+    return out + pen(seams, '#8d846e', 0.52) + path(hem, color, ink, 0.55);
+  }
+
+  function stall(seed) {
+    const r = random(seed), p = project(-6, -2.5), w = 24 + 2 * r(), h = 32 + 2 * r();
+    let out = timber(p(-w, 12, 0), p(-w, 12, h + 4), 1.9) + timber(p(w, 12, 0), p(w, 12, h + 4), 1.9);
+    out += face([p(-w, 0, 13), p(w, 0, 13), p(w, 10, 13), p(-w, 10, 13)], '#c6af87');
+    out += face([p(-w, 0, 5), p(w, 0, 5), p(w, 0, 13), p(-w, 0, 13)], '#ad9573');
+    let slats = '';
+    for (let u = -w + 2; u < w; u += 2.8) slats += seg(p(u, 0, 6), p(u, 0, 12));
+    out += pen(slats, '#7c7057', 0.5);
+    const a = p(-w + 3, 1, 14), b = p(6, 2, 14);
+    out += wares(r, a[0], a[1], 0.85) + wares(r, b[0], b[1], 0.55);
+    for (const u of [-w, w]) out += timber(p(u, -1, 0), p(u, -1, h), 1.8);
+    out += canopy(r, p(-w - 3, -4, h), p(w + 3, -4, h - 1), p(w + 3, 16, h + 5), p(-w - 3, 16, h + 6));
+    return group(out);
+  }
+
+  function house(seed, kind) {
+    const r = random(seed);
+    const inn = kind === 'inn', shop = kind === 'shop', hut = kind === 'hut', hall = kind === 'hall', yard = kind === 'yard';
+    const w = (hut ? 80 : yard ? 83 : 98) + r() * 5, d = (hut ? 22 : 26) + 2 * r();
+    const h = (inn ? 47 : hall ? 40 : hut ? 26 : 34) + 2 * r();
+    const p = project(yard ? -15 : -10, yard ? -13 : -5.5), half = w / 2, z = hall ? 5 : 2;
+    const l = -half, e = half, wall = pick(r, walls);
+    let out = face([p(l - 2, -2, 0), p(e + 2, -2, 0), p(e + 2, d, 0), p(e + 2, d, z), p(e + 2, -2, z), p(l - 2, -2, z)], '#aba086');
+    out += face([p(e, 0, z), p(e, d, z), p(e, d, h), p(e, 0, h)], '#b6aa8c');
+    out += face([p(l, 0, z), p(e, 0, z), p(e, 0, h), p(l, 0, h)], wall);
+    let grain = '', pegs = '', blocks = '';
+    for (let i = 0; i < 18; i++) {
+      const v = 1 + r() * (d - 4), y = z + r() * (h - z - 2);
+      grain += seg(p(e, v, y), p(e, v + 1 + r() * 2, y + 0.2));
+    }
+    const bays = hut ? 3 : hall || inn ? 5 : 4;
+    const bay = w / bays;
+    for (let i = 0; i < bays; i++) {
+      const a = l + i * bay + 2, b = a + bay - 4;
+      const door = shop ? i === 1 || i === 2 : i === Math.floor(bays / 2);
+      const top = inn ? 24 : h - 6, mid = z + 0.48 * (top - z);
+      if (door) {
+        out += face([p(a, 0, z), p(b, 0, z), p(b, 0, top), p(a, 0, top)], '#635d49');
+        const u = a + (b - a) * 0.58;
+        if (!shop) {
+          out += face([p(a, 0, z), p(u, 2, z), p(u, 2, top), p(a, 0, top)], '#a18a67');
+          for (let x = a + 2; x < u; x += 2.7) grain += seg(p(x, 1, z + 1), p(x, 1, top - 1));
+        } else {
+          const v = p(a + 1, -1, mid - 1);
+          out += wares(r, v[0], v[1], 0.54) + timber(p(a, -1, mid - 2), p(b, -1, mid - 2), 2.1);
+        }
+      } else if (!hut || i === 0) {
+        out += lattice(r, p, a, b, mid - 1, top, 0, hall || (shop && i % 2));
+        out += timber(p(a - 1, -1, mid - 1.6), p(b + 1, -1, mid - 1.6), 1.3);
+        if (hall || inn) grain += line([p(a + 1, 0, z + 2), p(b - 1, 0, z + 2), p(b - 1, 0, mid - 4), p(a + 1, 0, mid - 4), p(a + 1, 0, z + 2)]);
+      }
+      if (inn) out += lattice(r, p, a, b, 31, h - 5, 0, i % 2);
+    }
+    for (let i = 0; i <= bays; i++) {
+      const u = l + i * bay;
+      out += timber(p(u, -0.7, z), p(u, -0.7, h), hut ? 1.6 : 2.5, hall ? '#8b6954' : cedar);
+      pegs += seg(p(u - 0.7, -1, h - 5), p(u + 0.8, -1, h - 5));
+      if (hall || inn) blocks += bracket(p, u, -1, h - 2.6, 0.88);
+    }
+    out += timber(p(e, d, z), p(e, d, h), 2) + timber(p(l - 1, 0, h - 3.8), p(e + 1, 0, h - 3.8), 2.6);
+    out += pen(grain, '#82755a', 0.52) + path(blocks, '#998164', ink, 0.7) + pen(pegs, dark, 0.8);
+    if (inn) out += timber(p(l - 1, -1, 27), p(e + 1, -1, 27), 2.8);
+    if (shop || inn) {
+      const end = shop ? e - 9 : l + 2.4 * bay, start = l + 4, hh = inn ? 23 : h - 4;
+      for (const u of [start, end]) out += timber(p(u, -9, 0), p(u, -9, hh - 4), 1.25);
+      out += canopy(r, p(start - 1, -10, hh - 4), p(end + 1, -10, hh - 4), p(end, 0, hh), p(start, 0, hh));
+      const a = p(e - 3, -2, inn ? 31 : h - 5);
+      out += pen('M' + xy(a) + 'l10 1m-2 -0.2v3', ink, 1.2);
+      out += face([move(a, 3, 3), move(a, 11, 3.7), move(a, 10.5, 17), move(a, 3.2, 16.4)], inn ? '#ab7859' : silk);
+      out += mark(a[0] + 3.5, a[1] + 5.1, 0.70, inn ? 1 : (r() < 0.5 ? 0 : 2));
+    }
+    out += roof(r, p, w + (hall ? 17 : 13), -5.5, d + 11, h, (hut ? 16 : hall ? 21 : 17) + r() * 2, hut ? 3 : 8.5, hut ? 2 : hall ? 5.5 : 3.5, hut);
+    if (yard) {
+      const a = -49, b = 54, gap = [1, 16], v = -17, top = 15;
+      out += face([p(b, v, 0), p(b, 19, 0), p(b, 19, top), p(b, v, top)], '#b5aa8f');
+      for (const span of [[a, gap[0]], [gap[1], b]]) {
+        const [s, f] = span;
+        out += face([p(s, v, 0), p(f, v, 0), p(f, v, top), p(s, v, top)], '#cbbb99');
+        out += timber(p(s - 1, v, top), p(f + 1, v, top), 2.3, '#84836f');
+      }
+      out += timber(p(b, v, top), p(b, 19, top), 2.3, '#84836f');
+      for (const u of gap) out += timber(p(u, v, 0), p(u, v, 20), 2.7);
+      out += face([p(-2, v - 2, 19), p(19, v - 2, 19), p(17, v + 3, 23), p(0, v + 3, 23)], '#888771');
+    }
+    return group(out);
+  }
+
+  // t walks from the left landing to the right, s across the deck from far to near.
+  function deck(t, s, z = 0) {
+    const a = Math.abs(2 * t - 1);
+    return [-210 + 420 * t + 24 * (s - 0.5), -132 + (t < 0.5 ? 22 : 127) * a * a * (2 - a) + 31 * (s - 0.5) - z];
+  }
+
+  function pennant(r, a, h, dir) {
+    const top = move(a, 1.5, -h), tip = move(top, dir * 19, -1);
+    let out = timber(a, top, 1.7, '#a08d68');
+    out += pen(seg(move(top, -dir * 2, 3), tip), ink, 1.1);
+    const flag = 'M' + xy(move(top, dir * 2.4, 3)) + 'Q' + xy(move(top, dir * 9, 1.4)) + ' ' + xy(tip) + 'q' + xy([-dir, 10]) + ' ' + xy([-dir * 4, 16]) + 'l' + xy([-dir * 3.2, -2]) + 'l' + xy([-dir * 2.2, 3.5]) + 'q' + xy([-dir * 2, -3]) + ' ' + xy([-dir * 6.7, -2]) + 'Z';
+    out += path(flag, pick(r, ['#ad8064', '#beb291', '#b29c79']), ink, 0.75);
+    out += pen(seg(move(top, dir * 3.5, 5), move(tip, -dir, 2.2)) + seg(move(top, dir * 3, 17.8), move(top, dir * 9, 16.8)), '#e1c69c', 0.85);
+    const k = move(top, dir > 0 ? 4.6 : -13.9, 5);
+    return out + mark(k[0], k[1], 0.77, r() < 0.5 ? 0 : 1);
+  }
+
+  function rail(side) {
+    const stations = 19;
+    let posts = '', caps = '', upper = '', middle = '', foot = '';
+    for (let i = 0; i <= stations; i++) {
+      const t = i / stations, a = deck(t, side), b = deck(t, side, 12.7 + (i % 3 === 0 ? 1.2 : 0));
+      posts += line([move(a, -1.05, 0), move(a, 1.05, 0.2), move(b, 0.82, 0), move(b, -0.82, 0)]) + 'Z';
+      caps += seg(move(b, -1.35, -0.2), move(b, 1.3, 0.15));
+      if (i === stations) break;
+      const u = (i + 1) / stations;
+      upper += seg(deck(t, side, 10.5), deck(u, side, 10.5));
+      middle += seg(deck(t, side, 5.4), deck(u, side, 5.4));
+      foot += seg(deck(t, side, 1.1), deck(u, side, 1.1));
+    }
+    return pen(foot, ink, 1.3) + pen(middle, '#8b6853', 1.35) + pen(upper, ink, 2.4) + pen(upper, '#a5745c', 1.23) + path(posts, red, ink, 0.65) + pen(caps, '#b49b78', 0.9);
+  }
+
+  function archRibs(r, side, rear) {
+    const count = 7, palette = rear ? ['#766e56', '#81755b'] : ['#a18864', '#988261', '#ad9572'];
+    let out = '', bindings = '', pins = '';
+    const node = (t, low) => deck(t, side, -(low ? 6 + 16 * Math.sin(Math.PI * t) : 3.7));
+    for (let i = 0; i < count; i++) {
+      const a = i / count, b = (i + 1) / count;
+      out += timber(node(a, true), node(b, true), rear ? 3.6 : 5, pick(r, palette));
+    }
+    for (let layer = 0; layer < 2; layer++) {
+      for (let i = 0; i < count; i++) {
+        const a = Math.max(0, (i - 0.14) / count), b = Math.min(1, (i + 1.14) / count);
+        const x = node(a, layer === 1), y = node(b, layer === 0);
+        out += timber(x, y, rear ? 2.7 : 3.7, pick(r, palette));
+        if (rear) continue;
+        for (const t of [0.17, 0.205, 0.76, 0.795]) {
+          const v = mix(x, y, t), slope = (y[1] - x[1]) / (y[0] - x[0]);
+          bindings += seg(move(v, -1.7 * slope, 1.7), move(v, 1.7 * slope, -1.7));
+        }
+        const v = mix(x, y, 0.5);
+        pins += seg(v, move(v, 0.55, 0.15));
+      }
+    }
+    return out + pen(bindings, '#675941', 0.62) + pen(pins, dark, 1.1);
+  }
+
+  function bridgeBooth(r, t, width) {
+    const a = t - width / 840, b = t + width / 840;
+    const f = 0.31, back = 0.015;
+    let out = '';
+    for (const u of [a, b]) out += timber(deck(u, back), deck(u, back, 23), 1.12);
+    out += face([deck(a, f, 5), deck(b, f, 5), deck(b, f, 9), deck(a, f, 9)], '#ad9471');
+    out += face([deck(a, f, 9), deck(b, f, 9), deck(b, back, 9), deck(a, back, 9)], '#c3b18d');
+    const dish = deck(a + 0.009, f - 0.05, 9.6);
+    out += wares(r, dish[0], dish[1], 0.63);
+    for (const u of [a, b]) out += timber(deck(u, f), deck(u, f, 19.5), 1.15);
+    return out + canopy(r, deck(a - 0.005, f + 0.04, 20), deck(b + 0.005, f + 0.04, 19.6), deck(b + 0.005, back - 0.04, 23.5), deck(a - 0.005, back - 0.04, 23));
+  }
+
+  function bridge(seed) {
+    const r = random(seed);
+    let out = archRibs(r, 0.04, true);
+    for (let i = 1; i < 14; i++) {
+      const t = i / 14, z = -(i % 2 ? 4.5 : 6 + 16 * Math.sin(Math.PI * t));
+      out += timber(deck(t, 0.04, z), deck(t, 0.98, z), i % 2 ? 2.8 : 4, '#85785b');
+    }
+    out += archRibs(r, 0.96, false);
+    const near = samples(56, t => deck(t, 1)), far = samples(56, t => deck(t, 0));
+    out += face(near.concat(samples(56, t => deck(1 - t, 1, -4.6))), '#a18c68');
+    out += face(far.concat(near.slice().reverse()), '#c6b18a');
+    let joints = '', checks = '', sparks = '', ends = '';
+    const count = 77;
+    for (let i = 0; i < count; i++) {
+      const t = (i + 0.25 * r()) / count, bend = (r() - 0.5) * 0.0032;
+      joints += line([deck(t, 0.005), deck(t + bend, 0.43), deck(t + bend * 0.3, 0.995)]);
+      const a = r() * 0.65, u = t + 0.004 + r() * 0.002;
+      checks += seg(deck(u, a), deck(u + 0.0008, a + 0.10 + r() * 0.12));
+      if (i % 3 === 0) sparks += seg(deck(t + 0.0025, 0.51), deck(t + 0.002, 0.83 + 0.14 * r()));
+      ends += seg(deck(t, 1, -0.45), deck(t + 0.0006, 1, -3.6));
+    }
+    out += pen(joints, '#82745a', 0.58) + pen(checks, '#9f8d6c', 0.47) + pen(sparks, '#e0cba2', 0.62) + pen(ends, '#79694f', 0.62);
+    out += rail(0.025) + pennant(r, deck(0.022, 0), 42, -1) + pennant(r, deck(0.973, 0.03), 38, 1);
+    out += bridgeBooth(r, 0.19 + r() * 0.06, 30 + 3 * r());
+    if (r() < 0.72) out += bridgeBooth(r, 0.76 + 0.04 * r(), 23 + r() * 4);
+    return group(out + rail(0.98));
+  }
+
+  function gate(seed) {
+    const r = random(seed), p = project(-33, -18), span = 168, depth = 89, level = 110;
+    const center = -2, radius = 31, spring = 38, outer = 38;
+    const arc = (theta, rad, v = 0) => p(center + rad * Math.cos(theta), v, spring + rad * Math.sin(theta));
+    const arch = (rad, v = 0) => samples(26, t => arc((1 - t) * Math.PI, rad, v));
+    const lf = center - radius, rt = center + radius;
+    let out = face([p(span, 0, 0), p(span, depth, 0), p(span - 5, depth - 3, level), p(span - 5, 0, level)], '#a29e87');
+    const aperture = [p(lf, 0, 0), ...arch(radius), p(rt, 0, 0)];
+    out += face(aperture, '#66634f');
+    out += face([p(lf, 0, 0), p(lf, 17, 0), p(lf, 17, spring), arc(Math.PI, radius)], '#8c8972');
+    const vault = samples(13, t => arc(Math.PI * (1 - 0.5 * t), radius));
+    out += face(vault.concat(vault.map(q => move(q, 13.6, -8.84)).reverse()), '#7d7b64');
+    let lining = '';
+    for (let h = 6; h < spring; h += 6) lining += seg(p(lf, 0, h), p(lf, 17, h));
+    for (let i = 1; i < 7; i++) lining += seg(arc(Math.PI - i * Math.PI / 14, radius), arc(Math.PI - i * Math.PI / 14, radius, 17));
+    out += pen(lining, '#5e604e', 0.63);
+    out += face([p(-span, 0, 0), ...aperture, p(span, 0, 0), p(span - 5, 0, level), p(-span + 5, 0, level)], '#b9b198');
+    let mortar = '', sideMortar = '', weather = '', edgeLight = '';
+    for (let row = 0; row < 19; row++) {
+      const h = 2.5 + row * 5.6, h2 = h + 5.6, bound = span - 5 * h2 / level - 1;
+      const gap = h <= spring ? outer + 1 : h < spring + outer ? Math.sqrt(outer * outer - (h - spring) ** 2) + 1 : 0;
+      const intervals = gap ? [[-bound, center - gap], [center + gap, bound]] : [[-bound, bound]];
+      for (const [left, right] of intervals) {
+        let u = left;
+        while (u < right - 1) {
+          const next = Math.min(right, u + 17 + r() * 12);
+          if (r() < 0.83) mortar += seg(p(u + r(), 0, h), p(next, 0, h + (r() - 0.5) * 0.52));
+          if (next < right - 1 && r() < 0.88) mortar += seg(p(next, 0, h), p(next + r() * 0.6, 0, h2 - 0.25));
+          if (r() < 0.29) edgeLight += seg(p(u + 1, 0, h - 0.7), p(Math.min(next, u + 9), 0, h - 0.7));
+          if (next - u > 5 && r() < 0.42) weather += line([p(u + 2, 0, h + 1.4), p(u + 3.2, 0, h + 2.5), p(u + 4.2, 0, h + 2.4)]);
+          u = next;
+        }
+      }
+      const x = span - 5 * h / level, d = depth - 3 * h / level;
+      sideMortar += seg(p(x, 0.5, h), p(x, d, h));
+      for (let v = 5 + (row % 2) * 8; v < d - 2; v += 15 + r() * 7) sideMortar += seg(p(x, v, h), p(x - 0.26, v, h2));
+    }
+    out += pen(mortar, '#938d78', 0.68) + pen(sideMortar, '#807f6b', 0.63) + pen(edgeLight, '#d2c6a8', 0.62) + pen(weather, '#9d947a', 0.59);
+    const ring = arch(outer).concat(arch(radius).reverse());
+    out += face(ring, '#c6b99b');
+    let voussoirs = '';
+    for (let i = 0; i <= 17; i++) voussoirs += seg(arc(Math.PI * i / 17, radius), arc(Math.PI * i / 17, outer));
+    for (const sign of [-1, 1]) {
+      const a = center + sign * radius, b = center + sign * outer;
+      out += face([p(a, 0, 0), p(b, 0, 0), p(b, 0, spring), p(a, 0, spring)], '#c2b59a');
+      for (let h = 6; h < spring; h += 6.4) voussoirs += seg(p(a, 0, h), p(b, 0, h));
+    }
+    out += pen(voussoirs, '#827964', 0.87);
+    out += face([p(-164, -1, level), p(164, -1, level), p(164, depth - 2, level), p(-164, depth - 2, level)], '#beb39a');
+    out += timber(p(-165, -1, level - 1), p(164, -1, level - 1), 3.8, '#a59b80') + timber(p(164, -1, level - 1), p(164, depth - 2, level - 1), 3.8, '#96917c');
+    function parapet(u0, v0, u1, v1, count, color) {
+      const at = (t, z) => p(u0 + (u1 - u0) * t, v0 + (v1 - v0) * t, level + z);
+      const pts = [at(0, 0), at(0, 5)];
+      let caps = '', cracks = '';
+      for (let i = 0; i < count; i++) {
+        const a = (i + 0.12) / count, b = (i + 0.73) / count;
+        pts.push(at(a, 5), at(a, 10), at(b, 10), at(b, 5));
+        caps += seg(at(a, 9.1), at(b, 9.1));
+        cracks += seg(at((a + b) / 2, 1.7), at((a + b) / 2, 4.8));
+      }
+      return face(pts.concat([at(1, 5), at(1, 0)]), color) + pen(caps + cracks, '#8b836d', 0.55);
+    }
+    out += parapet(-163, depth - 3, 163, depth - 3, 20, '#b0ab91') + parapet(163, depth - 3, 163, 0, 6, '#a8a48b');
+    const q = (u, v, h) => p(u, 21 + v, h);
+    out += face([q(-102, 0, level), q(102, 0, level), q(102, 0, 184), q(-102, 0, 184)], '#c5b698');
+    out += face([q(102, 0, level), q(102, 45, level), q(102, 45, 184), q(102, 0, 184)], '#aa9e83');
+    let fret = '', braces = '', feet = '';
+    for (let i = 0; i <= 7; i++) {
+      const u = -101 + i * 202 / 7;
+      out += timber(q(u, 0, level + 1), q(u, 0, 184), 4.1, '#987960');
+      feet += seg(q(u - 2.9, 0, level + 2), q(u + 2.9, 0, level + 2));
+      if (i === 7) break;
+      const a = u + 2.5, b = u + 202 / 7 - 2.5;
+      if (i === 3) {
+        out += face([q(a, 0, level + 1), q(b, 0, level + 1), q(b, 0, 143), q(a, 0, 143)], '#726a54');
+        fret += seg(q((a + b) / 2, 0, level + 2), q((a + b) / 2, 0, 142));
+      } else out += lattice(r, q, a, b, level + 10, 143, 0, i % 2);
+      out += lattice(r, q, a, b, 163, 182, 0, i % 2 === 0);
+    }
+    for (const v of [14, 29, 44]) {
+      out += timber(q(102, v, level), q(102, v, 184), 3.4);
+      fret += seg(q(102, v - 11, 128), q(102, v - 3, 128)) + seg(q(102, v - 8, 118), q(102, v - 8, 141));
+    }
+    out += pen(fret, ink, 0.8) + pen(feet, '#706753', 2.6);
+    out += roof(r, q, 233, -8, 61, 147, 10.5, 10, 5.3);
+    out += timber(q(-106, -0.6, 184), q(106, -0.6, 184), 4.5, '#897057');
+    for (let i = 0; i < 15; i++) braces += bracket(q, -100 + 200 * i / 14, -0.8, 186.3, i % 2 ? 0.94 : 1.35);
+    out += path(braces, '#ab8b69', ink, 0.86);
+    out += roof(r, q, 249, -11, 68, 190, 29, 17, 7.3);
+    return group(out + parapet(-163, -1, 163, -1, 21, '#c2b69a'));
+  }
+
+  window.Arch = { house, bridge, gate, stall };
+})();
+
+</script><script>
+(function (global) {
+  'use strict';
+
+  const ink = '#494232', silk = '#dccdae', paper = '#e4d7bb', straw = '#c4ab79';
+  const wood = '#ac8c64', timber = '#816b52', shade = '#777f74', blue = '#848f8c';
+  const green = '#909780', rust = '#a27c65', skin = '#cfb493', hair = '#595449';
+  const coats = [blue, green, '#a9a28b', '#b9ad90', '#94968b', '#ba987d', '#9a9f92'];
+  const under = ['#787c70', '#918374', '#757f7b', '#9b937c'];
+
+  function random(seed) {
+    let s = 2166136261;
+    for (const ch of String(seed == null ? 0 : seed)) s = Math.imul(s ^ ch.charCodeAt(0), 16777619);
+    return function () {
+      s = (s + 0x6d2b79f5) | 0;
+      let t = Math.imul(s ^ (s >>> 15), 1 | s);
+      t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const pick = (r, a) => a[Math.floor(r() * a.length)];
+  const path = (d, fill = 'none', w, attr = '') => `<path d="${d}" fill="${fill}"${w == null ? '' : ` stroke-width="${w}"`}${attr ? ' ' + attr : ''}/>`;
+  const detail = (d, w = .43, color = ink) => path(d, 'none', w, `stroke="${color}"`);
+  const group = (inner, attr = '') => `<g${attr ? ' ' + attr : ''}>${inner}</g>`;
+  const at = (inner, tf) => group(inner, `transform="${tf}"`);
+  const action = (inner, name) => group(inner, `class="fg-${name}"`);
+  const ellipse = (x, y, a, b, fill, w = .6) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${fill}" stroke-width="${w}"/>`;
+  const root = (inner, cls, r, w) => group(inner, `class="fg-${cls}" style="--fg-delay:-${(.15 + r() * 8).toFixed(2)}s;--fg-beat:${(1.64 + r() * .58).toFixed(2)}s;--fg-sway:${(5.3 + r() * 2).toFixed(2)}s" stroke="${ink}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" fill="none"`);
+
+  // 同一张斜侧脸留出鼻尖的负形；不同头饰不靠放大头部辨认。
+  function head(hat, beard, scarf) {
+    const neck = path('M-.7-22.7 Q.1-20.7-.9-19.4 L1.5-18.2 3-19.8 Q1.8-20.8 2.7-22', skin, .54);
+    const face = path('M-1.9-24.8 Q-1.5-26.6 1-26.2 3.2-26.2 3.3-24.4 L3.5-23.7 4.2-22.8 3.5-22.5 Q3.6-20.8 2.4-20.8 L1.1-21.1 Q.1-21.7-.4-22.5 C-1.7-21.8-2.3-23.2-1.9-24.8Z', skin, .53);
+    const features = detail('M2-24.2q.55-.23 1.02-.02 M2.62-23.71l.16.03 M2.96-21.83l.54-.06 M-.94-23.36q.45-.48.78.29', .36);
+    let cap = '';
+    if (hat === 'reed') {
+      cap = path('M-5.8-24.3 Q-3.5-25.5-1.2-27.9 L.2-28.6 Q2-26.8 5.5-25.2 Q1.8-23.7-5.8-24.3Z', straw, .61) + detail('M-4.9-24.6q5 .3 9.5-.7 M-1-27.1l-2 1.8 M.1-27.6l-.4 1.9 M.9-27.1l1.6 1.3 M-2.4-24.1l3 3.4 2.4-3.5', .36, timber);
+    } else if (hat === 'scholar') {
+      cap = path('M-2.8-24.5l-.7-2 .9-.8-.3-1.3q2.3-1.2 4.8.2l.6 3.2-1.1.6-3.1-.1-.3 1.7Z', hair, .55) + path('M-2.6-25.4q-1.4-.1-3.8-1.4l-.2.7q2.4 1.8 4.2 1.5 M-2.1-24.8q-1 1.3-2.3 2l.4.5q2.1-.9 2.9-2.2', '#706f62', .44) + detail('M-2.4-26.1q2 .4 4.7-.1', .38, '#b6ae92');
+    } else if (hat === 'bun') {
+      cap = path('M-2.3-23.1 Q-3.4-23.9-2.3-25.8 Q-3.9-27.5-2.3-28.5 Q-.4-29.8.4-27 Q2.8-27.3 3.4-25.2 Q1.2-25 .5-24 Q.1-23.6-.5-23.8 L-.8-22.2Z', hair, .52) + detail('M-2.4-26.6q1.1.6 2.8-.3 M-3.4-27.6l4 .6', .41, scarf);
+    } else {
+      cap = path('M-2.5-22.9q-.6-1.1.1-3-.7-1.7 1.1-2.3 1.4-.6 2.1 1.2 2.1.3 2.5 2.1l-4.3.8-.3 1.4Z', hair, .54) + path('M-2.8-25.1q2.9.2 5.9-1l.3.7q-2.5 1.3-5.1 1.2l-.8 2.6-.8.3.8-3Z', scarf, .43);
+    }
+    return neck + face + features + cap + (beard ? detail('M1.3-21.3q.5 1.3 1.3 2 .8-1.1.6-2.1 M2-21l.45.95', .45, hair) : '');
+  }
+
+  function foot(x, back, cloth, move, riding) {
+    const leg = riding ? (back ? 'M-.9-10.8Q-1.6-8.7-4.1-7.9L-3-1.9l1.4-.3-.3-5q3.8-.8 4.6-3Z' : 'M-.8-11q3.2.5 5.6 3.1l-1.4 6.2-1.5-.2.6-5.1L-1-8.4Z') : (back ? 'M-.8-10.1 1-9.7Q.7-6-.3-5.1L-2.1-1.2l-1.5-.6 1.7-4.3Z' : 'M-.9-10.2l2.2.1.6 4.1L3-1.7l-1.5.5L-.4-5.7Z');
+    const fx = riding ? (back ? -2.2 : 3) : (back ? -2.8 : 2.2);
+    const shoe = at(path('M-.9-1.9q.6.5 1.45.2l1.25.52q.58-.02 1.03-.33.55.47.17.93Q1.9-.12.6-.1l-1.55-.07Z', hair, .48) + detail('M-.5-.57q1.6.24 3.1-.27', .28, silk), `translate(${fx} 0)`);
+    const marks = riding ? '' : (back ? detail('M-1.8-4l1.57.55 M-2.3-3l1.4.45', .32, silk) : detail('M.4-4.1l1.52-.45 M.85-3.1l1.49-.44', .32, silk));
+    const art = path(leg, cloth, .61) + marks + shoe;
+    return at(move ? action(art, back ? 'step-b' : 'step-a') : art, `translate(${x} 0)`);
+  }
+
+  function basket(x, y, size, full) {
+    const art = path('M-4.6-4.1Q-1.4-4.9 4.9-4.2L4.1-.8Q.6.6-3.9-.4Z', straw, .56) + ellipse(.13, -4.2, 4.72, 1.04, full ? '#aa9675' : '#948363', .44) + detail('M-4.1-3.1q4 .9 8.5-.1 M-3.9-1.9q4.2.9 8.1-.1 M-2.6-3.7l.5 3 M-.9-3.4l.2 3.2 M1.2-3.5l-.1 3.2 M3.1-3.7l-.4 3', .29, timber);
+    return at(art, `translate(${x} ${y}) scale(${size})`);
+  }
+
+  function yoke() {
+    const rig = detail('M-12.2-17.9-15-9.1 M-12.2-17.9-9.5-9 M11.9-17.3 9-7.6 M12-17.4 15-7.7', .4) + basket(-12.3, -6.15, .69, true) + basket(12, -4.72, .69, true) + path('M-14-17.5Q-1-21.2 13.8-17.1l-.05.59Q.2-19.85-14-16.97Z', wood, .49);
+    return action(rig, 'yoke');
+  }
+
+  function person(seed, role = 'walker', face = 1) {
+    const r = random(seed), coat = pick(r, coats), pants = pick(r, under), scarf = pick(r, [shade, rust, silk]);
+    if (!['walker','porter','vendor','watcher','boatman','rider','scholar','woman'].includes(role)) role = 'walker';
+    const lady = role === 'woman', long = lady || role === 'scholar', carry = role === 'porter', pole = role === 'boatman', ride = role === 'rider';
+    const walk = role === 'walker' || carry || lady, lean = role === 'watcher' ? (r() < .5 ? 3 : 23) : carry ? 9 : pole ? 11 : ride ? 4 : 0;
+    const hat = lady ? 'bun' : role === 'scholar' ? 'scholar' : pole || ((carry || role === 'vendor') && r() < .5) ? 'reed' : 'wrap';
+    const robe = long ? (lady ? '#a29780' : pick(r, ['#b0b3a3','#bec0ae',silk])) : coat;
+    const legs = foot(-.72, true, pants, walk, ride) + foot(.58, false, pants, walk, ride);
+    const body = long ? path('M-1.5-19.9Q-3.6-19.7-3.6-17.4l.5 5.8Q-3.5-7.4-5.2-3.4q2.5 1.1 5 .7l1.5.55 4.2-1q-1.3-3.7-2.2-8.8l.2-5.2q-.1-1.6-2.4-2.8Z', robe, .65) + detail('M-1.6-10.3q-.45 3.8-1.8 6.3 M.1-9.3l-.15 5.9 M1.7-10.4q.25 3.7 1.8 6.8') : path('M-1.4-20q-2.5.1-3 2.5l.7 6q-.1 2.4-1.1 4.8 2.7 1.2 5.2.55l1.9.5 2.35-1.18Q3.4-9.1 3-12l.4-4.8q.15-2.1-2.3-3.4Z', robe, .66) + detail('M-2.6-10.8l-.8 3.1 M.6-10.6l1.05 3.4 M1.85-10.3l1 2.2');
+    const collar = path('M-1.4-20.1.7-18.6l1.35-1.48.83.7L.8-16.8l-2.86-2.72Z', lady ? rust : silk, .42) + detail('M.9-16.9.2-13.3 M-2.6-17.2l.5 3.2', .34);
+    const belt = path('M-3.25-12.9q3.15.7 6.45-.24l-.08 1.23q-3.42 1.02-6.33.14Z', lady ? rust : pants, .45) + detail('M1.4-11.6q-.1 2.1 1.2 3.2 M1.8-11.6l1.6 2.1', .37);
+    const fingers = (x, y, angle = 0) => at(path('M-.6-.45.63-.5l.72.64 1.02.08q.45.2.13.53l-.94.13q-.9.3-1.64-.35Z', skin, .4), `translate(${x} ${y}) rotate(${angle})`);
+    let near, far;
+    if (pole) {
+      far = '';
+      near = action(path('M-8.2-32.9Q-3-24.9 12.8.6l-.48.28Q-1-20.7-8.7-32.6Z', wood, .41) + path('M1.1-18.7q1.5-.3 3.3 1.9l2 1.6-.86 1.4-3.3-1.8Z', pants, .55) + fingers(6,-14.4,-28) + path('M-2.8-18.2q1.5-1.45 2.7.35l1.2 3.3 1.95-2.2 1.35.95q-.8 2.7-3.1 4.1-2.4-1.1-4.1-5.1Z', coat, .61) + fingers(3.85,-16.5,-85) + detail('M-1.1-15.9l1.75 2.2 M2.65-16.15l1.4.95', .4), 'poling');
+    } else if (carry) {
+      far = path('M1.1-18.4q1.4-.35 2.7 2.5l2.5-.7.35 1.33-3.7 1.6-2.2-2.6Z', coat, .56) + fingers(6.2,-16,-85);
+      near = path('M-3-18.3q1.2-1.25 2.3.35l1.5 3.6q1.85-1.5 2.6-4.05l1.45.5q-.58 4.3-3.85 6.12-2.9-1.55-4-6Z', coat, .64) + fingers(3.95,-18.55,-96) + detail('M-1.7-16.45l1.5 2.95 M3.15-17.35l1.15.44', .38);
+    } else if (role === 'watcher' || ride || role === 'vendor') {
+      const pointing = role === 'watcher' && lean > 10;
+      far = path('M1.6-18.5q1.35-.1 2.15 1.6l.9 3.1 2.64 1.12-.55 1.2-3.49-1.04-2.2-3.3Z', coat, .55) + fingers(6.9,-12.22,12);
+      near = path('M-3.3-18.2q1.1-1.1 2.25.1l1.9 4.55 3.6.86-.55 1.94q-3.6.05-5.15-1.38-1.5-1.9-2.15-6.07Z', coat, .63) + fingers(4.5,-11.7,pointing ? 21 : -12) + detail('M-1.7-16.5q.5 2.3 1.55 3.4 M3.55-12.8l-.45 1.68', .38);
+      if (pointing) near += detail('M5.7-11l2.15 1.2', .47);
+      if (role === 'vendor') near += path('M4.7-11.9l3.1-1.3 1.1.6-3.5 1.7Z', straw, .43);
+    } else if (long) {
+      far = '';
+      near = path('M-3.15-18.32q1.3-1 2.4.65l1.8 3.14 3.65-.6.6 2.75q-3 .85-5.1.12-2.55-2.23-3.35-6.06Z', lady ? coat : robe, .62) + fingers(5.1,-14.3,-19) + detail('M-2-17.4q1.1 2.7 2.35 3.3 M3.75-14.95l.58 2.6', .37);
+    } else {
+      far = action(path('M1.6-18.5q1.5 0 1.9 2.8l2.1 3.4-1.22.91-2.94-3.15Z', coat, .56) + fingers(5.22,-11.95,52), 'arm-b');
+      near = action(path('M-3.45-18.1q1.5-1.28 2.4.55l-.1 3.85-1.26 3.93-1.85-.47.7-4Z', coat, .65) + fingers(-3.18,-9.55,77) + detail('M-2.4-16.8l-.03 3.2 M-3.96-11.1l1.6.4', .38), 'arm-a');
+    }
+    const torso = far + body + collar + belt + head(hat, !lady && !pole && r() < .26, scarf) + (carry ? yoke() : '') + near;
+    return root(at(legs + at(torso, `rotate(${lean} 0 -9)`), `scale(${Number(face) < 0 ? -1 : 1} 1)`), 'person fg-' + role, r, .62);
+  }
+
+  // 船的近舷最后落墨，盖住船工鞋底与货垛底部。
+  function hull(sx, sy, wash) {
+    const top = path('M-99-24Q-83-18-62-18.4L68-22.2Q88-23 101-31l-4.3 6.2Q76-15.7 64-15.2L-62-11.8Q-82-12.7-99-24Z', '#c2ad88', .85) + detail('M-90-21.3Q-77-17-63-16.6l129-4.1Q84-21.5 95-26.4 M-73-16.6l7.5 3.8 M-52-17.45l8.9 4.35 M-32-18l8.5 4.18 M-11-18.5l8.8 4 M12-19.3l9 3.8 M34-20.1l9.1 3.9 M56-20.8l8 3.8 M77-22l6 2.2', .51, timber);
+    const side = path('M-99-24Q-80-13.2-62-12.8L63-16.3Q82-17.5 101-31 95-15.4 79-9.7 69.5-4.2 55-3.3L-51-1.3Q-66-1-76.7-6.6-89-12.3-99-24Z', wash, .89) + path('M-98.2-23.3Q-78-12.7-62-12.6l125-3.55Q83-18 99.9-29.5l-1.5 3.05Q80-15 63.5-14.1L-61-10.7q-20-1-35.8-10.7Z', timber, .53) + detail('M-88-16.5q15.5 9.15 29.6 9.25L60.5-10q16-.85 30.15-10.05 M-80.2-10.5q11.5 6.7 26.7 6.6L56.2-6.2q15.7-.9 26.2-7.13 M-60-10.2l1.35 2.8 M-39-7.5l1.2 3.4 M-19.7-11.7l1.1 3.46 M2.2-8.5l.95 3.2 M28-13.1l1.4 3.4 M49-9.6l1.28 3.4 M73-14.8l.85 2.7', .53, '#72604d') + detail('M-65-9.5l8.5.6m5.2.1 9-.2 M-30-5.9l13.2-.35 M9.2-11.4l11.5-.3 M36.5-7.9l7.75-.24 M61-11.8l5.6-.74', .34, '#d3bc97');
+    return [top, side].map(p => at(p, `scale(${sx} ${sy})`));
+  }
+
+  function awning(x, y, w, h, tint) {
+    const roof = path('M0 0Q3-22 16-23.3L73-26Q83-25.1 88-5.1L72-.9Z', tint, .85) + path('M0 0q4-21.3 15.8-23.3Q24-20.7 28-1.1Z', '#aa9677', .7) + path('M3.7-.7q3.2-17.9 11.8-19.3 6.4 1.15 9 18.5Z', '#6d6959', .61) + detail('M5-1.3q3.4-16.2 9.1-17.3 M15.4-19.6l.35 18 M20.4-13.4l-.12 11.6', .5, wood) + detail('M25-23.7q9.6 4.8 13.3 22 M38.5-24.3q9.7 5.3 13.2 22.2 M52.2-25q9.7 5.4 13.25 22.3 M66.8-25.6q9.5 5.4 13 21.2 M17.8-22.5l55.3-2.45 M22.4-17.65l56.4-2.74 M25.4-12.25l56.6-2.7 M27.3-7.8l56.8-2.35 M28.35-4.15l57.1-2.5', .51, '#877558') + detail('M30-21.4l4-.23m8.7-.4 3.9-.22m9.5-.42 4.8-.22 M36-14l4.1-.2m9-.4 4.4-.22m9.7-.5 4.1-.2 M43.5-5.35l4.35-.2m10-.4 4.2-.22m9.4-.42 4.5-.23', .39, '#ded0ac');
+    return at(roof, `translate(${x} ${y}) scale(${(w/88).toFixed(3)} ${(h/26).toFixed(3)})`);
+  }
+
+  function sack(x, y, k, tint) {
+    return at(path('M-5.9-.3Q-8-2.6-5.4-5.6l2.8-2.2-.6-1.4 1.9-.4.65 1.4q3.9-.3 6.15 2.6Q8-3 6.7-.8q-5.6 2-12.6.5Z', tint, .61) + detail('M-3.65-5.85l1.8-1.25 M-.6-7.4l1.75 1.75 M3.4-2.3l1.65-.9 M-4.5-1.15l2.5.35', .4, timber), `translate(${x} ${y}) scale(${k})`);
+  }
+  const aboard = (seed, who, x, y, k, facing) => at(person(seed, who, facing), `translate(${x} ${y}) scale(${k})`);
+  function mooringCoil(x, y, k) {
+    return at(detail('M-6 .4C-12-1.9-2-5.5 5.6-3.7 13-1.9 6.3.6-.2.8-6.4 1-8.3-.8-5.1-2.1-.8-3.8 7.7-3.1 6.3-1.35 5.4-.23-1.75.18-3.2-.75q-.6-.85 3.7-1.25 M6-.35q4 1.7 9.8-.15', .67, '#77674d'), `translate(${x} ${y}) scale(${k})`);
+  }
+  function boat(seed, kind = 'cargo') {
+    const r = random(seed);
+    if (!['cargo','ferry','skiff','moored','lowered'].includes(kind)) kind = 'cargo';
+    const cargo = kind === 'cargo'||kind === 'lowered', ferry = kind === 'ferry', moored = kind === 'moored';
+    const sx = cargo ? 1 : ferry ? .75 : moored ? .65 : .49, sy = cargo ? 1 : ferry ? .77 : moored ? .74 : .55;
+    const [deck, wall] = hull(sx, sy, pick(r, ['#ac8e6c','#b59b77','#a38b6e']));
+    const woven = pick(r, [straw, '#bdab85', '#b1a589']);
+    let gear = '', trim = '';
+    if (cargo) {
+      gear = detail('M-83-19.9Q-40-44-14.5-84.3 M-73-16.4Q-37-43-14.5-84.3 M-14-83.9Q23-49.1 80-21.4 M-13.7-77.6Q19.5-48 63-19.9', .65, '#726c5a') + path('M-11.6-18.1-15.7-86.9l1.65-.5 4.7 69.1Z', wood, .77) + path('M-28.6-69.4-1-77l.57 1.27-27.9 7.7Z', timber, .54) + path('M-26.6-68.6q10.3-5.15 24.4-6.8l.45 2.1q-11.8 2.5-24.9 7.05Z', silk, .56) + detail('M-24-69.4l1 2.55 M-18.9-70.9l.95 2.42 M-12.9-72.5l.75 2.3 M-7.1-74.1l.9 2.27 M-2.1-73q.75 16.7-7.4 38.1 M-26.6-67q3.1 14.8 14.2 30', .44, timber);
+      if(kind==='lowered') gear = path('M-67 -34l1.2 -1.4 55 16 -.7 2z',wood,.74)+detail('M-67 -34q28 5 50 4l36 11 M-63 -32q16 9 37 12 M-62 -33l34 7m-29 -8 1 2m11 1.2-.4 1.5',.59,'#746a55')+aboard(seed+'mast','watcher',-16,-18,.81,-1);
+      gear += aboard(seed+'aft', 'boatman', -74, -16, .77, -1) + awning(-61,-14.9,52,27,woven) + sack(6,-17,1.43,silk) + sack(19,-17.3,1.5,'#bab297') + sack(12.4,-24.6,1.19,'#c5b392') + basket(34,-16.8,2.17,true) + basket(46,-17.5,1.67,true) + aboard(seed+'bow', 'boatman', 70,-19.6,.86,1);
+      trim = mooringCoil(57,-17.8,.67) + detail('M-67-19l-.5-4.4 M-64.5-18.7l-.5-4.2 M81.8-22l-.55-4.3 M84.1-22.5l-.65-4.3', 1.15, timber);
+    } else if (ferry) {
+      gear = aboard(seed+'stern','boatman',-51,-12,.73,-1) + awning(-40,-11.7,40,20,woven) + aboard(seed+'guest','scholar',8,-13,.72,1) + aboard(seed+'guest2','woman',19,-14.1,.69,-1) + sack(31,-14,.81,silk) + aboard(seed+'bow','boatman',48,-14.8,.75,1);
+      trim = path('M-3-22.3l39-1.15v1.24l-39 1.2Z', wood, .5) + detail('M-1.7-21.9v8.6 M11-22.3v8.65 M24-22.7v8.65 M35-22.9v8.45', .9, timber);
+    } else if (moored) {
+      gear = awning(-31,-10.6,52,24,woven) + basket(32,-12.2,1.25,true) + mooringCoil(42,-13.8,.72) + path('M-55-15.4 19-24.7l.15.95-74.3 9.65Z', wood, .51);
+      trim = detail('M55-15.6q5.3-6.5 7.5-4.8 1.5 2.1-2.3 3.5', .66, timber);
+    } else {
+      gear = path('M-21-9.7l6.3-.3 2.6 2.2-6.6.15Z M3-10.3l5.7-.26 2.6 2.1-5.63.25Z', wood, .47) + aboard(seed+'scull','boatman',-25,-8.5,.73,-1) + basket(18,-9.6,1.29,false) + mooringCoil(28,-10.4,.52);
+    }
+    const water = at(detail('M-101-4.7q4.6 1.65 13 .9m3.6.7q6 1.6 11.5 1 M-92-2.2q5 .9 9.4.7 M71-2.1q9.3.1 15.5-1.8m4.6-.7 7.45-1.55 M86-.8l7.8-1', .58, shade), `scale(${sx} ${sy})`);
+    return root(water + action(deck + gear + trim + wall, 'rock'), 'boat fg-'+kind, r, .74);
+  }
+
+  function animalLeg(x, y, h, step, hoof, tint) {
+    const art = path('M-2.6 0q-.3 3.4.9 5.9l-.7 4.2L-3.7 15l.4 1.45 1.38-.12L.14 11.1l1.26-4.16Q3 3.5 2.77 0Z', tint, .64) + path('M-3.49 15.15l1.81.15.6 1.68-3.56-.1Z', hoof, .49) + detail('M-.45 6.4l.68.68 M-2.6 13.8l1.18.4', .34, timber);
+    return at(art, `translate(${x} ${y}) skewX(${step}) scale(1 ${(h / 17).toFixed(3)})`);
+  }
+  function animal(seed, kind = 'donkey') {
+    const r = random(seed);
+    if (!['donkey','camel','ox'].includes(kind)) kind = 'donkey';
+    const camel = kind === 'camel', ox = kind === 'ox';
+    const coat = camel ? pick(r, ['#b8a07c','#b39b77']) : ox ? pick(r, ['#a08d71','#a79477','#9d8f79']) : pick(r, ['#9c9989','#a39b85','#989b90']);
+    let torso, tail, headArt, acc, legs;
+    if (camel) {
+      legs = animalLeg(-12,-22,21,-14,hair,'#a68f70') + animalLeg(12,-22,21,13,hair,'#a68f70') + animalLeg(-16,-22,22,8,hair,coat) + animalLeg(16,-22,22,-12,hair,coat);
+      torso = path('M-23-24q-.6-6.5 3.35-9.4 3.7-2.3 6.2-10.5 1.6-3.8 3.8.25l3.8 7.25q2 2.5 4.1-.8l4-8.4q1.7-3.35 3.5.55l3.2 8.85q2.4 5.25 9 4.5l1 8.7q-3.65 5.1-9.1 2.9-8.1 4.2-17.4.9-4.34 3.65-9.2.8Z',coat,.84);
+      headArt = path('M13.5-31.3q6.5 1.7 9.25-4.3 2.1-4.85 3.3-13.65l-.6-3.6q.1-1.7 1.3-1.2l1.64 2.6q2.4-2.2 5.9-.8l2.28 1.86 4.8 1.2q1.2 1.35-.7 2.65l-4.2.65q-2.9 1.3-4.8-.45-1.45 15.1-5.15 21.8-4.55 8.3-11.4 4.3',coat,.77) + detail('M29.16-49.2q.9-.73 1.95-.5 M30-49.15l.32.05 M38.5-48.55l1-.14 M36.8-46.8l3.8-.81 M28-44.9q-1.2 9.7-3.5 14.1 M18.1-27q2.1-.1 4.2-3.5',.48);
+      tail = path('M-21.7-31.5q-5.3 2-4.1 11.4l-.9 3.55q1.65-.22 2.4-2.3l-.15-4.05q-.2-5.15 3.05-6.4Z',coat,.64);
+      acc = path('M-15-36.7q6.4 3.6 13.7 2.3L9-37.5l2.9 10.1q-12.7 4.7-25.6-.25Z', rust,.61) + sack(-5,-27.3,1.35,straw) + detail('M-13.2-36.1l3.15 14.7 M1.3-34.65l1.8 14.25 M33.5-51.3l1.55 5.4q-3.8 13.5-15.8 20.5',.64,timber);
+    } else if (ox) {
+      legs = animalLeg(-10.4,-16,15.4,-12,hair,'#8b816d') + animalLeg(11,-15.4,14.9,13,hair,'#8b816d') + animalLeg(-13.8,-15.9,15.9,7,hair,coat) + animalLeg(14.7,-15.6,15.6,-10,hair,coat);
+      torso = path('M-20.5-20q-.1-5.8 4-7.4 6.7-2.4 15.1-.9 6.5.85 10.6-2 3.85-2.75 8.1.2 3.2 3.7 7.1 5.8l-1.8 6.8q-2.1 2.5-4.7 2.1-1.3 2.6-3.6 3.1-3.4-.2-5.2-2.9-10.6 4.3-20.65 1.2-4.1 2.5-7.05-.4Z',coat,.84);
+      headArt = path('M17-26.3q3.8-2 7.9.2l3.4 4.3 3.5 2.8q1.2 1.7-.9 3.4-3.7 1.4-6-1.2l-3.25-1.8q-2.4 1.25-4.45-1.1',coat,.73) + path('M22.3-25.8q4.9.55 7.1-4.9.2 5.75-5.9 7.1Z M19.9-26q-5.4-.6-6.6-6.1-1.2 5.75 4.9 8.35Z',silk,.65) + path('M21.1-24.4q-3.3-1.3-6.2.4 2.8 2.7 5.6 1.2',coat,.56) + detail('M23.5-22.7q1-.6 1.9.15 M24.33-22.29l.37.1 M28-18l1.2-.18 M27-16.9l2.6.73 M18-18.5q0 3.4 2.1 3.4',.46);
+      tail = path('M-18.7-26q-4.2.6-3.8 8.6l-.3 6.7q-2 2.3-1.7 4.5 2.6-1.25 3.4-4.45l.4-9.7q.4-3.3 2.8-3.95Z',coat,.62);
+      acc = detail('M23.3-26.3l-1 7.7 4.3 1.9 2.45-2.9 M26.7-16.9q-4.4 4.8-9.2 4.25 M-13.3-26.1q-3.1 2.9-3.25 6.7 M9.8-25.9q-.5 5.1 2.25 8.4 M-7.5-16.5q5.4 1.7 9.8-.2',.53,timber);
+    } else {
+      legs = animalLeg(-8.8,-13.6,13.1,-16,hair,'#888677') + animalLeg(8.5,-13.5,12.9,12,hair,'#888677') + animalLeg(-11,-13.7,13.7,7,hair,coat) + animalLeg(10.7,-13.6,13.6,-13,hair,coat);
+      torso = path('M-16.6-18.1q-.2-5.2 4.1-6.4 5.5-1.3 10.6.65 5.95 1.3 10.5-2.35l4.6-4.2 4.7 3.2-4.6 11.1q-2.45 5.4-6.2 3.25-8.4 3.3-15.1.6-3.4 2.5-6.3.4Z',coat,.76);
+      headArt = path('M11.9-27.9q1.6-4.7 4.5-5.55l-2-6.2q-.15-2.45 1.32-.6l3.5 5.95 1.2-6.4q.75-2.1 1.4-.35l-.21 7.7q2.5 1.1 2.65 3.4l1.9 3.9q1 1.7-.3 2.75-2.25 1.5-4.35-.55l-2.7-2.6-2.3.3',coat,.68) + path('M9.6-25.2l-.8-1.6 2.9-2.05 1.1-2.1 2.6-1.8 1.5.8q-4 3.8-5 6.5Z',hair,.47) + path('M22.15-26.4q1.65.25 2.7-.7l1.24 2.09q.48 1.2-1.05 1.8-1.85.32-3.05-1.55Z',silk,.45) + detail('M19.8-30.2q.8-.6 1.69-.12 M20.55-29.78l.33.05 M24.1-25.3l.56.1 M14.95-38.5l1.71 4.2 M20.75-38.5l-.24 3.9',.4);
+      tail = path('M-15.3-22.7q-3.7 2.2-3.2 8.6l-1.4 2.2.3 2.6q2.3-1 2.8-3.9-.6-4.6 2.5-7.7Z',hair,.54);
+      acc = path('M-9-24.5q6.8 1.6 12.8.35l1.2 7.6q-6.2 2.1-13.4-.05Z',rust,.57) + path('M-6.3-24.95q4 .75 7.65.3l1.45 2.2q-5.7 1.25-10.55-.5Z',wood,.58) + detail('M-8.2-17.7q5.9 1.3 12-.2 M-3.8-22l.25 9.2 M19.1-32.7l-1.2 5.8 4.85 1.85 1.2-2.2 M22.6-24.8q-5.3 7.5-12.8 5.6',.49,timber);
+    }
+    return root(legs + action(tail,'tail') + torso + headArt + acc,'animal fg-'+kind,r,.7);
+  }
+
+  function wheel(x, y, radius) {
+    let spokes = '';
+    for (let i=0;i<12;i++) {
+      const a = (i+.17)*Math.PI/6;
+      spokes += `M.4 .2L${(Math.cos(a)*7.9).toFixed(2)} ${(Math.sin(a)*8.65).toFixed(2)} `;
+    }
+    return at(ellipse(0,0,8.85,9.75,wood,.76) + ellipse(0,0,7.75,8.65,'#cbbb96',.5) + detail(spokes,.91,timber) + detail('M-5.7-6.5l-1.09-1.08 M6.4-4.8l1.17-.68 M1.8 8.36l.23 1.08 M-7.6 2.35l-.84.38',.51) + ellipse(.27,.15,1.74,1.68,timber,.57) + ellipse(.52,.15,.72,.71,straw,.36), `translate(${x} ${y}) scale(${radius/9.75})`);
+  }
+  function cart(seed, kind = 'hand') {
+    const r = random(seed), ox = kind === 'ox', k = ox ? 1.13 : .87;
+    const load = basket(-11,-14.8,1.63,true) + basket(1,-15.1,1.75,true) + sack(-7,-22.1,.87,silk) + sack(3,-21.8,.76,'#b4ae8e');
+    const frame = path('M-23-14.7 10.6-16.3 18.5-14.4-15.8-11.6Z',wood,.67) + path('M-22-14.3l6.1 3.5 31.5-2.2-.25 1.75-32.05 2.14-5.45-3.47Z',timber,.64) + detail('M-18.5-15.2l1.2 5.5 M8.9-16l1.75 3.25',.58) + path('M-18.7-11.6l1.27.12-1.14 8.9-1.1.12Z',wood,.5);
+    const shafts = path(ox ? 'M1-13.5 37.9-21.6l.35 1.45-37.7 8.2Z M8.8-15.3l27.5-6.9.6.92-26.1 7.55Z' : 'M2-13.2q13.5-.7 27.8-5.15l.3 1.28Q14.3-12.1 2.6-11.7Z M8-15.4q11.5-1.7 20.5-5l.45 1.1q-11.4 4.22-19.7 5.25Z',wood,.63);
+    const cartBody = wheel(-11.8,-12.05,8.1) + frame + load + detail('M-18.4-22.65l3.68 12.8 M2.65-27l5.7 15.55 M-20-18.6l.6 6.34 M12-19.5l.6 6.3',.65,timber) + shafts + wheel(-4.5,-9.85,9.5);
+    const beast = ox ? at(animal(seed+'draft','ox'),'translate(31 0) scale(.88)') + path('M35.2-22.7q3.4-3.6 9.9-2.2l-.23 1.3q-5.7-.85-9.1 2.5Z',wood,.63) + detail('M39.4-23.95q-1.3 6.5 2.25 7.7l2.1-7.5 M37.7-21.6l-14 6.5L12-12.5',.59,timber) : '';
+    return root(at(beast + cartBody, `scale(${k}) translate(${ox ? -16 : -4} 0)`), 'cart fg-'+(ox ? 'ox-cart':'hand-cart'),r,.67);
+  }
+
+  const motionCSS = `
+.fg-step-a,.fg-step-b,.fg-arm-a,.fg-arm-b,.fg-yoke,.fg-poling,.fg-rock,.fg-tail{transform-box:fill-box;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:alternate;animation-delay:var(--fg-delay,0s)}
+.fg-step-a,.fg-step-b,.fg-arm-a,.fg-arm-b,.fg-yoke{animation-duration:calc(var(--fg-beat,1.85s)*.52);transform-origin:50% 0%}
+.fg-step-a,.fg-arm-b{animation-name:fg-step-forward}.fg-step-b,.fg-arm-a{animation-name:fg-step-back}
+.fg-yoke{transform-origin:50% 5%;animation-name:fg-shoulder}
+.fg-poling{transform-origin:52% 46%;animation-name:fg-set-pole;animation-duration:calc(var(--fg-beat,1.85s)*1.62)}
+.fg-rock{transform-origin:50% 97%;animation-name:fg-river-rock;animation-duration:var(--fg-sway,6s)}
+.fg-tail{transform-origin:80% 5%;animation-name:fg-tail-flick;animation-duration:var(--fg-sway,6s)}
+@keyframes fg-step-forward{from{transform:rotate(-7deg)}to{transform:rotate(5deg)}}
+@keyframes fg-step-back{from{transform:rotate(6deg)}to{transform:rotate(-6deg)}}
+@keyframes fg-shoulder{from{transform:rotate(-1.35deg)}to{transform:rotate(1.45deg)}}
+@keyframes fg-set-pole{0%,9%{transform:rotate(-4deg)}88%,100%{transform:rotate(6deg)}}
+@keyframes fg-river-rock{from{transform:rotate(-.48deg)}to{transform:rotate(.42deg)}}
+@keyframes fg-tail-flick{0%,70%,100%{transform:rotate(0deg)}85%{transform:rotate(5deg)}}
+body.paused .fg-person *,body.paused .fg-boat *,body.paused .fg-animal *{animation-play-state:paused!important}`;
+
+  global.Fig = {person, boat, animal, cart, motionCSS};
+})(window);
+
+</script><script>
+/* World coordinates: the left edge is the end of the handscroll. Painter's-order
+   objects use a separate depth so tall foreground motifs occlude naturally. */
+(() => {
+'use strict';
+const W=600*528/24.8,H=600,TILE=620, ns='http://www.w3.org/2000/svg';
+const groups=[],tiles=new Map(),objects=new Map(),cache=new Map(); let uid=0;
+const round=v=>Math.round(v*100)/100;
+function random(seed){let a=seed|0;return()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296}}const r=random(1168); const between=(a,b)=>a+(b-a)*r(),choose=a=>a[Math.floor(r()*a.length)];
+const el=(tag,attrs='')=>`<${tag} ${attrs}/>`;
+const path=(d,fill='none',stroke='#5f5541',sw=.9,extra='')=>el('path',`d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" ${extra}`);
+function add(x,y,s,reach,make,depth=y){groups.push({id:uid++,x,y,s,reach:reach*Math.abs(s),make,depth});}
+function person(x,y,s,role,face=null,depth=y){const seed=uid+465,f=face||choose([-1,1]);add(x,y,s,37,()=>Fig.person(seed,role,f),depth)}
+function house(x,y,s,kind){let seed=uid+64;add(x,y,s,174,()=>{let body=Arch.house(seed,kind);return seed%5===0&&kind!=='inn'&&kind!=='shop'?`<g transform="scale(-1 1)">${body}</g>`:body})}
+function tree(x,y,s,kind){let seed=uid+75;add(x,y,s,164,()=>Land.tree(seed,kind))}
+function stall(x,y,s=1){let seed=uid+493;add(x,y,s,90,()=>Arch.stall(seed));person(x+18*s,y+8*s,s*.89,'vendor',-1)}
+function ship(x,y,s,kind){let seed=uid+536;add(x,y,s,190,()=>Fig.boat(seed,kind))}
+function field(x,y,s){let seed=uid+978;add(x,y,s,215,()=>Land.field(seed))}
+function animal(x,y,s,kind){let seed=uid+886;add(x,y,s,90,()=>Fig.animal(seed,kind))}
+function cart(x,y,s,kind){let seed=uid+324;add(x,y,s,120,()=>Fig.cart(seed,kind))}
+function stone(x,y,s,kind){let seed=uid+500;add(x,y,s,65,()=>Land[kind](seed))}
+function prop(x,y,s,make,reach=80,d=y){add(x,y,s,reach,make,d)}
+/* Hand-drafted narrative props. All marks are paths in local coordinates. */
+function fence(n=6){let v='';for(let i=0;i<2;i++)v+=path(`M0 ${-8-i*6}l${n*13} ${-n*2.2}`,'none','#786a4b',1.9);for(let j=0;j<=n;j++)v+=path(`M${j*13} ${-j*2.2}l-.5 -18m2.2 1 .1 15`,'none','#706044',.95);return v}
+function jars(){let v='';for(let j=0;j<8;j++){let x=(j%5)*9+(j>4?4:0),y=(j>4?4:0)-(j%5)*1.4;v+=`<g transform="translate(${x} ${y})">`+path('M-2 -13q2 -1 4 0l.1 2Q8 -8 5 -2Q1 2 -4 -.8q-4 -5 1 -10Z','#a4987a','#5c5643',.7)+path('M-3 -12q3 .9 6 -.4m-7 4q3 1 8 0','none','#746952',.5)+'</g>'}return v}
+function grain(){let v='';for(let j=0;j<5;j++){let x=j*10,y=j%2*-4;v+=`<g transform="translate(${x} ${y})">`+path('M-9 0q-3 -8 3 -17l4 -1 -1 -4 5 .3 -2 4q7 7 8 16Q1 2 -9 0Z','#c0ae85','#655c45',.85)+path('M-5 -4q1 -7 5 -13m4 14q0 -9 -2 -13','none','#8a7b5d',.6)+'</g>'}return v}
+function landing(){let v=path('M-37 -4l50 -13 39 9 -50 17z','#ac9a75');for(let j=0;j<10;j++){let x=-36+j*5;v+=path(`M${x} ${-3-j*1.25}l37 9`,'none','#75684e',.65)}return v+path('M-35 -4v10m37 1v9m48 -24v10M-11 -12v-17m2 16v-15','none','#5f513b',2)}
+function tent(seed){let v=path('M-43 -42l8 -14 50 -5 18 9 7 15 -51 10z','#ac9b79','#5a503b',1)+path('M-43 -42q25 0 32 15l51 -10 -1 8q-24 7 -50 10l-32 -14z','#c9b38b','#6a5d43',.9)+path('M-40 -34v33m30 -20V7m46 -34v26M-36 -3l35 9 30 -8m-67 -3v7m36 4v7m29 -12v7','none','#5b513d',1.8);for(let i=0;i<11;i++){let x=-30+i*5;v+=path(`M${x} ${-55-i*.39}q6 10 14 22`,'none','#817458',.55)}return v+`<g transform="translate(-26 -2) scale(.65)">${jars()}</g>`}
+function sedan(){return path('M-64 -17l104 -5 20 2 -105 5z','#968162')+path('M-21 -16l6 -31 24 -5 17 9 -3 27 -26 6z','#8d7e65')+path('M-25 -43l9 -11 24 -5 22 11 -3 6 -22 -7 -27 10z','#7b7d69')+path('M-12 -42l18 -4v25l-20 4z','#b9a77e')+path('M10 -45l11 5v16l-11 -4z','#6c6856')+path('M-12 -41q5 6 12 2m-9 3q4 3 8 0m-5 5 4 6M-22 -15l24 7 25 -6','none','#5e5542',.75)}
+function pavilionArch(){let v=path('M-37 1V-73l4 -.6V0zm72 -8V-81l4 -1v74z','#8d644e')+path('M-46 -66q13 0 15 -11l53 -7q7 9 26 8l-5 5 -75 12z','#82816c')+path('M-39 -62l77 -12 -2 12 -72 11z','#b5a07c')+path('M-27 -58q11 31 26 3 20 19 28 -8','none','#916e54',2.3)+path('M-34 -55q11 7 17 2l-7 18 -7 -9zm65 -11q-10 10 -15 8l9 16 2 -10z','#ada085')+path('M-11 -59l24 -4v8l-24 4z','#6b5c46');return v+`<text x="2" y="-54.5" fill="#dfcba4" style="font:5px serif" text-anchor="middle" transform="rotate(-8 2 -54.5)">正　店</text>`}
+function walkingGroup(x,y,k,spread=52,scale=1){for(let j=0;j<k;j++){const a=between(-spread/2,spread/2),b=between(-7,8);person(x+a,y+b+.13*a,scale*between(.8,1.04),choose(['walker','walker','porter','watcher','scholar','woman']))}}
+// Lower city's high street: irregular courts, lanes, awnings and courtyard trees.
+function cityRoad(x){return 348+47*Math.sin(x/530)+18*Math.sin(x/238)}
+function cityRoadArt(a,b){let top=[],bot=[],inner=[];for(let x=a-36;x<=b+40;x+=22){let y=cityRoad(x);top.push(`${round(x)} ${round(y-34)}`);bot.unshift(`${round(x)} ${round(y+55)}`);inner.push(`${round(x)} ${round(y+55)}`)}return path('M'+top.join(' L')+' L'+bot.join(' L')+'Z','#dfcba3','none')+path('M'+inner.join(' L'),'none','#b9a580',1.2)}
+function compose(){
+for(let i=0;i<28;i++){let x=i*147+between(3,45);if(Math.abs(x-3420)<230)continue;let y=cityRoad(x);house(x,y-between(60,95),between(.85,1.2),choose(['inn','hall','shop','yard']));if(i%2===0)house(x-69,y-120,between(.75,1),'yard');if(i%3!==1)tree(x+between(-80,80),y-between(72,110),between(.7,1.14),choose(['elm','bare','pine']));if(i%3!==0)stall(x+between(-45,45),y-22,between(.68,.95));walkingGroup(x,y+10,Math.floor(between(3,7)),120,1.02);if(i%5===2){cart(x+18,y+33,1,'hand');person(x+63,y+33,1,'porter')}if(i%4===1)prop(x+60,y-15,1,jars);if(i%4===0)prop(x-51,y-32,1.07,pavilionArch);if(i%4===3)animal(x-34,y+16,1,'donkey');if(i%5>1){house(x+40,between(527,590),between(1.1,1.5),choose(['shop','hut','inn']));tree(x+115,between(525,590),between(1,1.37),choose(['elm','bare']))}}
+const gateX=3420,gateY=cityRoad(gateX)+5;prop(gateX,gateY,1.08,()=>Arch.gate(534),272);for(let k=0;k<5;k++){animal(gateX+65+k*60,gateY+18+k*2,1.06,'camel');if(k%2===0)person(gateX+45+k*60,gateY+21+k*2,.97,'porter',-1)}walkingGroup(gateX-80,gateY+42,9,125,1);
+// Riparian settlement and bustling landings on both sides of the bridge.
+for(let i=0;i<35;i++){let x=3960+i*180+between(-42,42),y=Land.farBank(x),road=Math.min(y-17,391);if(Math.abs(x-6950)>135){if(i%5!==4)house(x,road-between(17,57),between(.78,1.1),choose(['hut','inn','shop','yard']));if(i%3!==1)tree(x+between(32,74),road-40,between(.73,1.13),choose(['willow','elm','bare']));if(i%4===0)prop(x+24,road-8,.98,tent);walkingGroup(x+30,road,Math.floor(between(2,5)),86,.84)}if(i%5===3&&Math.abs(x-7150)>300){prop(x-29,y+3,.9,landing);prop(x-41,y-9,.9,grain);ship(x+35,y+43,between(.64,.79),'moored')}}
+for(let i=0;i<32;i++){let x=3920+i*201+between(-35,35),y=Land.nearBank(x);if(y>550||Math.abs(x-7360)<120)continue;if(i%4!==1)walkingGroup(x,y+35,Math.floor(between(2,6)),120,between(.87,1.04));if(i%5===2){prop(x-12,y+31,.96,grain);stall(x+53,y+72,.96)}if(i%4===0){house(x+14,y+139,between(1,1.28),choose(['hut','shop']));tree(x-60,y+109,between(.94,1.19),choose(['willow','elm']))}if(i%3===0)stone(x+60,y+6,1.11,'reeds');if(i%5===3)stone(x-64,y+8,1,'rocks')}
+// Deliberately composed vessels, including the long low craft entering the arch.
+for(const [x,t,s,k] of [[4480,.63,.85,'ferry'],[4930,.53,1,'cargo'],[5460,.54,.8,'skiff'],[5790,.49,.92,'moored'],[6265,.65,.96,'cargo'],[6610,.4,.81,'skiff'],[7017,.82,1.36,'lowered'],[7222,.53,.89,'ferry'],[7570,.6,1.01,'cargo'],[7978,.48,.72,'skiff'],[8335,.66,1.1,'cargo'],[8960,.48,.85,'ferry'],[9460,.58,1,'cargo'],[9940,.61,.8,'skiff']]){let far=Land.farBank(x),near=Land.nearBank(x);ship(x,far+(near-far)*t,s,k)}
+// Main bridge, its ramps, foreground shore market and mooring scene.
+const bx=7150,by=397;prop(bx,by,1,()=>Arch.bridge(13),280,by+15);
+for(let j=0;j<36;j++){let t=(j+.5)/36,lane=between(.34,.85),a=Math.abs(2*t-1);let dx=420*t-210+24*(lane-.5),yy=-132+(t<.5?22:127)*a*a*(2-a)+31*(lane-.5);person(bx+dx,by+yy,between(.75,.94),j%4===1?'watcher':choose(['walker','scholar','woman','porter']),j%3===1?-1:1,by+16+lane+j*.0001)}
+for(const [x,y,s,k] of [[6770,218,.92,'inn'],[6893,212,.83,'shop'],[7510,505,1.12,'shop'],[7707,555,1.23,'inn']])house(x,y,s,k);
+for(const [x,y,s] of [[6810,255,.82],[6870,275,.82],[7471,427,.99],[7548,444,.99],[7282,492,.95]])stall(x,y,s);
+walkingGroup(6895,269,10,101,.87);walkingGroup(7415,414,13,120,.97);walkingGroup(7300,488,8,96,1.04);
+prop(7500,434,1.1,grain);prop(7360,480,1.15,jars);cart(7462,465,1.05,'hand');animal(7180,487,1.07,'donkey');person(7206,492,1.02,'porter',-1);tree(6990,541,1.22,'willow');tree(6740,549,1.08,'bare');prop(6780,540,1.4,()=>fence(8));stone(7075,548,1.15,'reeds');stone(6870,548,1.1,'rocks');
+// Bridge approach: a continuous dusty trail, waterside timber quay, food stalls and tea tables.
+function tea(seed){let c=path('M-21 -12l26 -7 18 5 -26 8z','#ad946e')+path('M-19 -12v12m16 -6v12m24 -18v11','none','#66543b',1.7);for(let i=0;i<4;i++){let k=i*5;c+=path(`M${k-10} ${-13-i*.5}q3 1 5 -.7q0 4 -4 3z`,'#dfcd9e','#77684f',.7)}return c+path('M-21 1l-9 3m23 1 14 -3m-35 3v5m31 -8v6','none','#705e44',1.7)}
+function ramp(cx,cy,length,rise,width){let d='',d2='';for(let k=0;k<52;k++){let t=(Math.sin(k*42.773)*43758.54)%1;t=Math.abs(t);let shift=width*(Math.sin(1.6+k*13.7)*.45);let a=length*t,b=rise*t+shift;d+=`M${round(a)} ${round(b)}q5 -1 11 1`;if(k%5===0)d2+=`M${round(a)} ${round(b+3)}l7 2`}prop(cx,cy,1,()=>path(`M0 ${-width*.42} Q${length*.45} ${rise*.37-width*.58} ${length} ${rise-width*.44}l0 ${width*.88}Q${length*.48} ${rise*.54+width*.39} 0 ${width*.44}Z`,'#dac59c','none')+path(d,'none','#ab9571',.57,'opacity=".54"')+path(d2,'none','#efe0b9',.9),Math.abs(length)+100,5)}
+ramp(7358,403,614,154,44);ramp(6490,246,446,39,26);
+for(const [xx,yy,ss,k] of [[6578,192,.81,'yard'],[6663,166,.82,'hall'],[6670,239,1.03,'hut'],[6780,156,.76,'hut'],[6841,173,.68,'yard'],[7240,194,.7,'hut'],[7342,214,.78,'yard'],[7429,248,.92,'inn'],[7650,224,.82,'hut'],[7181,559,1.18,'yard'],[7350,600,1.33,'inn'],[7490,570,1.16,'hut']])house(xx,yy,ss,k);
+for(const [xx,yy,ss,k] of [[6630,184,.86,'elm'],[6794,180,.74,'bare'],[7400,222,.9,'elm'],[7498,256,1,'willow'],[7666,264,.93,'elm'],[7180,559,1.12,'elm']])tree(xx,yy,ss,k);
+for(const [xx,yy,ss] of [[6740,241,.76],[6800,261,.75],[7489,452,.93],[7616,492,.95],[7556,504,.98]])prop(xx,yy,ss,tent);
+for(const [xx,yy,ss] of [[6722,254,.7],[7450,469,.92],[7510,473,.94],[7604,515,1.03]]){prop(xx,yy,ss,()=>tea(7));person(xx-16,yy+1,.9*ss,'scholar',1);person(xx+11,yy+6,.91*ss,'vendor',-1)}
+prop(6752,274,.83,landing);prop(6838,279,.9,landing);prop(6811,272,.9,jars);prop(6882,278,.82,grain);walkingGroup(6828,271,6,92,.8);
+prop(7344,461,1,()=>fence(7));prop(7638,475,1.1,()=>fence(6));walkingGroup(7513,460,8,92,.98);walkingGroup(7605,496,7,87,.98);animal(7571,484,.99,'ox');cart(7660,493,1.04,'hand');
+// Individual walkers follow short ground routes; their limbs still animate independently.
+for(const [xx,yy,dist,face,role] of [[6710,261,50,1,'porter'],[6848,275,26,1,'walker'],[7395,423,54,1,'walker'],[7542,463,39,-1,'porter'],[7590,502,52,1,'walker'],[3510,cityRoad(3510)+22,51,1,'walker'],[1230,cityRoad(1230)+12,45,-1,'porter'],[8890,Land.farBank(8890)-13,40,-1,'walker'],[11355,338,48,-1,'porter']]){let seed=Math.round(xx);prop(xx,yy,1,()=>`<g class="travel" style="--dist:${dist*face}px;--rise:${face*dist*.14}px;--time:${10+seed%6}s;--phase:-${(seed%19)*.47}s">${Fig.person(seed,role,face)}</g>`,dist+35)}
+// Eastern outskirts: broad fields give way to hamlets and an escorted sedan.
+for(let i=0;i<20;i++){let x=9920+i*146+between(-33,33),y=330+44*Math.sin(x/320);if(i%3!==2){field(x+20,y-109,1.1);field(x-24,y+137,1.16)}if(i%4===1||i%5===0){house(x,y-62,between(.8,1),'hut');tree(x+between(46,61),y-58,between(.85,1.11),choose(['bare','elm','willow']));prop(x+18,y-41,.9,()=>fence(6))}if(i%3!==0)walkingGroup(x,y+13,Math.floor(between(1,4)),91,.93);if(i%4===3){animal(x+5,y+26,1,'ox');person(x+33,y+30,.94,'porter',1)}if(i%3===0)tree(x-26,y+137,between(1,1.31),choose(['willow','bare','pine']));if(i%4===2)stone(x+63,y+121,1.1,'rocks')}
+for(const [x,y] of [[11300,338],[10430,335]]){prop(x,y,1.08,sedan);person(x-50,y+6,1.07,'porter',-1);person(x+54,y+4,1.07,'porter',-1);person(x+82,y+7,1.03,'woman',-1);animal(x-90,y+12,.94,'donkey')}
+// A few carefully spaced foreground marks bind the otherwise very long ground plane.
+for(let i=0;i<56;i++){const x=i*229+between(0,90);if(Math.abs(x-7150)<400)continue;const seed=uid+957;if(i%3!==0)stone(x,between(510,585),between(.68,1.18),i%2?'rocks':'reeds');else prop(x,between(490,560),1,()=>fence(3+seed%4))}
+groups.sort((a,b)=>a.depth-b.depth||a.id-b.id);
+}
+function nodeSVG(){return document.createElementNS(ns,'g')}
+function init(){document.getElementById('art-defs').innerHTML=Land.defs();const style=document.createElement('style');style.textContent=Fig.motionCSS;document.head.appendChild(style);compose()}
+function update(left,right){const back=document.getElementById('land-back'),front=document.getElementById('scene');const lo=Math.max(0,left-100),hi=Math.min(W,right+100),a=Math.floor(lo/TILE),b=Math.floor(hi/TILE);for(const [key,g] of tiles)if(key<a||key>b){g.remove();tiles.delete(key)}for(let n=a;n<=b;n++)if(!tiles.has(n)){let g=nodeSVG(),x=n*TILE,x1=Math.min(x+TILE,W),id='section-'+n;g.innerHTML=`<defs><clipPath id="${id}"><rect x="${x}" width="${x1-x+.05}" height="600"/></clipPath></defs><g clip-path="url(#${id})">${Land.terrain(x,x1)}${Land.far(x,x1)}${x<4080?cityRoadArt(x,Math.min(x1,4080)):''}</g>`;back.appendChild(g);tiles.set(n,g)}
+let last=null,needed=new Set();for(let i=groups.length-1;i>=0;i--){const o=groups[i];if(o.x+o.reach<lo||o.x-o.reach>hi)continue;needed.add(o.id);let g=objects.get(o.id);if(!g){g=nodeSVG();g.setAttribute('transform',`translate(${round(o.x)} ${round(o.y)}) scale(${round(o.s)})`);let code=cache.get(o.id);if(code===undefined){code=o.make();cache.set(o.id,code);if(cache.size>580)cache.delete(cache.keys().next().value)}g.innerHTML=code;front.insertBefore(g,last);objects.set(o.id,g)}last=g}for(const [id,g] of objects)if(!needed.has(id)){g.remove();objects.delete(id)}}
+window.ScrollArt={W,H,init,update};
+})();
+</script><script>
+(() => {
+'use strict';
+const $=id=>document.getElementById(id),clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),stops=[
+ ['郊野春行',11640,'田塍之间，驴队与肩舆错身而过，茅舍隐在疏枝后。'],['汴水舟航',8860,'循两岸柳色望去，篷船泊在浅滩，摆渡的小舟穿行其间。'],['虹桥争渡',7150,'桥上有人俯身看船，桥下船工正忙；两岸的货担和摊棚挤到了桥头。'],['城门驼队',3420,'城楼下，驼队鱼贯而行。行商与挑夫在门前的路上相遇。'],['坊市百业',1250,'沿街的帘幕、货架与茶棚次第展开，汴京的日常藏在檐下。']];
+const svg=$('art'),canvas=$('canvas'),progress=$('progress'),chapterBox=$('chapters');
+const {W,H}=ScrollArt;let x=7150,y=322,z=innerWidth<650?1.25:1.57,vw=0,vh=0,scale=1,chapter=-1,moving=!matchMedia('(prefers-reduced-motion: reduce)').matches,tour=false,frame=0,lastTick=0,prevLo=NaN,prevHi=NaN;
+let pointers=new Map(),dragStart=null,pinch=null,dragged=false,tap=null;
+const icon=(btn,sym)=>btn.querySelector('use').setAttribute('href','#i-'+sym);
+function chapters(){stops.forEach(([name],i)=>{const b=document.createElement('button');b.className='chapter';b.innerHTML=`<span class="num">0${i+1}</span><span>${name}</span>`;b.onclick=()=>jump(i);chapterBox.appendChild(b)})}
+function size(){const rect=canvas.getBoundingClientRect();scale=Math.max(rect.height/H,rect.width/W)*z;vw=rect.width/scale;vh=rect.height/scale}
+function setChapter(n){if(n===chapter)return;chapter=n;for(let i=0;i<5;i++){const b=chapterBox.children[i];if(i===n)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')}$('chapter-no').textContent=`0${n+1} / 05`;$('description').textContent=stops[n][2];$('prev').disabled=n===0;$('next').disabled=n===4}
+function render(force=false){if(!vw||!vh)return;x=clamp(x,vw/2,W-vw/2);y=clamp(y,vh/2,H-vh/2);const l=x-vw/2,r=x+vw/2;svg.setAttribute('viewBox',[l,y-vh/2,vw,vh].map(s=>s.toFixed(3)).join(' '));if(force||!Number.isFinite(prevLo)||Math.abs(l-prevLo)>42||Math.abs(r-prevHi)>42){ScrollArt.update(l,r);prevLo=l;prevHi=r}let near=0;for(let i=1;i<5;i++)if(Math.abs(stops[i][1]-x)<Math.abs(stops[near][1]-x))near=i;setChapter(near);const pos=clamp((W-vw/2-x)/(W-vw)*100,0,100);progress.value=Math.round(pos*10);progress.style.setProperty('--pos',pos.toFixed(2)+'%');progress.setAttribute('aria-valuetext',`${stops[near][0]}，全卷 ${pos.toFixed(0)}%`);$('scale').textContent=Math.round(z*100)+'%';$('plus').disabled=z>=3.99;$('minus').disabled=z<=1.001}
+function drawLater(){if(!frame)frame=requestAnimationFrame(()=>{frame=0;render()})}
+function setTour(on){tour=on;lastTick=0;$('tour').setAttribute('aria-pressed',String(on));$('tour').querySelector('span').textContent=on?'停止展卷':'自动展卷';if(on){if(x<=vw/2+2)x=W-vw/2;cancelAnimationFrame(tourFrame);tourFrame=requestAnimationFrame(tick)}else cancelAnimationFrame(tourFrame)}let tourFrame=0;
+function tick(ts){if(!tour)return;const dt=lastTick?Math.min(ts-lastTick,90):0;lastTick=ts;x-=dt*.095/scale;render();if(x<=vw/2+.01){setTour(false);return}tourFrame=requestAnimationFrame(tick)}
+function updateMotion(){document.body.classList.toggle('paused',!moving);$('motion').setAttribute('aria-pressed',String(moving));icon($('motion'),moving?'pause':'play');$('motion').querySelector('span').textContent=moving?'暂停人物':'唤醒人物'}
+function zoom(value,px=.5,py=.5){setTour(false);const prevX=x+(px-.5)*vw,prevY=y+(py-.5)*vh;z=clamp(value,1,4);size();x=prevX-(px-.5)*vw;y=prevY-(py-.5)*vh;render(true)}
+function jump(i){setTour(false);i=clamp(i,0,4);x=stops[i][1];y=i===3?270:305;render(true)}
+function pointerRel(e){const rect=canvas.getBoundingClientRect();return [(e.clientX-rect.left)/rect.width,(e.clientY-rect.top)/rect.height]}
+function setFocus(on){document.body.classList.toggle('focused',on);$('focus').setAttribute('aria-pressed',String(on));$('focus').setAttribute('aria-label',on?'退出专注观画':'进入专注观画');$('focus').querySelector('span').textContent=on?'退出专注':'专注观画';icon($('focus'),on?'shrink':'expand');size();render(true)}
+function startGesture(){const p=[...pointers.values()];if(p.length===1){dragStart={mx:p[0][0],my:p[0][1],x,y};pinch=null}else if(p.length===2){const rect=canvas.getBoundingClientRect(),mx=(p[0][0]+p[1][0])*.5,my=(p[0][1]+p[1][1])*.5;pinch={dist:Math.max(1,Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1])),z,wx:x+(mx-rect.left-rect.width*.5)/scale,wy:y+(my-rect.top-rect.height*.5)/scale};dragStart=null;dragged=true}}
+canvas.addEventListener('pointerdown',e=>{if(e.button!==0||pointers.size>=2)return;setTour(false);canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);if(!pointers.size)dragged=false;pointers.set(e.pointerId,[e.clientX,e.clientY]);canvas.classList.add('dragging');startGesture()});
+canvas.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;pointers.set(e.pointerId,[e.clientX,e.clientY]);if(pinch&&pointers.size===2){const p=[...pointers.values()],rect=canvas.getBoundingClientRect(),dx=p[0][0]-p[1][0],dy=p[0][1]-p[1][1];z=clamp(pinch.z*Math.hypot(dx,dy)/pinch.dist,1,4);size();x=pinch.wx-((p[0][0]+p[1][0])*.5-rect.left-rect.width*.5)/scale;y=pinch.wy-((p[0][1]+p[1][1])*.5-rect.top-rect.height*.5)/scale;drawLater()}else if(dragStart){let dx=e.clientX-dragStart.mx,dy=e.clientY-dragStart.my;if(Math.abs(dx)+Math.abs(dy)>4)dragged=true;x=dragStart.x-dx/scale;y=dragStart.y-dy/scale;drawLater()}});
+function release(e){if(!pointers.has(e.pointerId))return;pointers.delete(e.pointerId);if(pointers.size){startGesture();return}canvas.classList.remove('dragging');dragStart=pinch=null;if(e.type==='pointerup'&&e.pointerType==='touch'&&!dragged){let pt=[e.clientX,e.clientY],now=performance.now();if(tap&&now-tap.t<340&&Math.hypot(tap.x-pt[0],tap.y-pt[1])<25){zoom(z>=1.9?1:2,...pointerRel(e));tap=null}else tap={t:now,x:pt[0],y:pt[1]}}}canvas.addEventListener('pointerup',release);canvas.addEventListener('pointercancel',release);canvas.addEventListener('lostpointercapture',release);
+canvas.addEventListener('dblclick',e=>{if(e.sourceCapabilities?.firesTouchEvents)return;zoom(z>=1.9?1:2,...pointerRel(e))});canvas.addEventListener('wheel',e=>{e.preventDefault();if(Math.abs(e.deltaX)>Math.abs(e.deltaY)*1.2||e.shiftKey){setTour(false);x+=(e.deltaX||e.deltaY)/scale;drawLater()}else zoom(z*Math.exp(-clamp(e.deltaY*(e.deltaMode===1?15:1),-250,250)*.0025),...pointerRel(e))},{passive:false});
+canvas.addEventListener('keydown',e=>{if(e.key==='+'||e.key==='=')zoom(z*1.24);else if(e.key==='-')zoom(z/1.24);else if(e.key===' '){moving=!moving;updateMotion()}else if(e.key==='Home'){x=W;setTour(false);render()}else if(e.key==='End'){x=0;setTour(false);render()}else if(e.key.startsWith('Arrow')){setTour(false);if(e.key==='ArrowLeft')x-=vw*.11;if(e.key==='ArrowRight')x+=vw*.11;if(e.key==='ArrowUp')y-=vh*.1;if(e.key==='ArrowDown')y+=vh*.1;render()}else return;e.preventDefault()});
+$('motion').onclick=()=>{moving=!moving;updateMotion()};$('tour').onclick=()=>setTour(!tour);$('focus').onclick=()=>setFocus(!document.body.classList.contains('focused'));$('plus').onclick=()=>zoom(z*1.24);$('minus').onclick=()=>zoom(z/1.24);$('scale').onclick=()=>zoom(1);$('prev').onclick=()=>jump(chapter-1);$('next').onclick=()=>jump(chapter+1);progress.addEventListener('input',()=>{setTour(false);x=W-vw/2-(W-vw)*progress.value/1000;render(true)});
+const dialog=$('about');$('about-open').onclick=()=>{setTour(false);dialog.showModal()};$('about-close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog){const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()}});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.open&&document.body.classList.contains('focused'))setFocus(false)});document.addEventListener('visibilitychange',()=>{if(document.hidden)setTour(false)});
+chapters();ScrollArt.init();size();updateMotion();render(true);new ResizeObserver(()=>{size();render(true)}).observe(canvas);
+})();
+</script>
+</body></html>
