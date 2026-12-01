@@ -1,4 +1,6 @@
 .workbuddy-ai/
+.workbuddy/
+.wbapp_*.genie
 node_modules/
 *.log
 .DS_Store

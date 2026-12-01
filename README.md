@@ -2,6 +2,10 @@
 
 <p align="center">《清明上河图》· 纯代码动态重绘与 3D 电影短片</p>
 
+## 在线观看
+
+**[点击观看 3D 电影版（在线）](https://wbapp-krzntdfgg7yxkx4pihlj5p.apps.workbuddy.host/?sharecode=ZDYCQJ4EH2)** — 打开后点击「开始放映」。二维长卷版请打开仓库里的 `清明上河图·动态手卷.html`。
+
 ## 直接打开
 
 - **[汴京入画·3D电影版.html](./汴京入画·3D电影版.html)** — 主推作品。双击即可离线播放，点击「开始放映」观看五镜头虹桥过船，也可自由环绕视角。
