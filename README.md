@@ -4,7 +4,8 @@
 
 ## 在线观看
 
-**[点击观看 3D 电影版（在线）](https://wbapp-krzntdfgg7yxkx4pihlj5p.apps.workbuddy.host/?sharecode=ZDYCQJ4EH2)** — 打开后点击「开始放映」。二维长卷版请打开仓库里的 `清明上河图·动态手卷.html`。
+- **[3D 电影版（在线）](https://wbapp-krzntdfgg7yxkx4pihlj5p.apps.workbuddy.host/?sharecode=ZDYCQJ4EH2)** — 打开后点击「开始放映」，五个镜头约 46 秒。
+- **[二维动态手卷（在线）](https://wbapp-krzntdfgg7yxkx4pihlj5p.apps.workbuddy.host/%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%C2%B7%E5%8A%A8%E6%80%81%E6%89%8B%E5%8D%B7.html?sharecode=ZDYCQJ4EH2)** — 从右向左展卷，可暂停、缩放、跳段。
 
 ## 直接打开
 
